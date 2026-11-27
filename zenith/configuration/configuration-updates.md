@@ -852,7 +852,7 @@ App admin panel>>Configuration>>General Configuration
 
 [![screenshot_1695927184457](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/footertext.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/footertext.webp)
 
-**NOTE**- This feature is available only in the PRO plan of the app.
+**NOTE**- This feature is available only in the Max plan of the app.
 
 Restrict sellers from adding option names
 -------------------------------------------------------

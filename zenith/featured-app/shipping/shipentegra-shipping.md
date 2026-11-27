@@ -18,6 +18,8 @@ To enable the feature in the app, the admin can allow sellers to manage order fu
 
 This feature app will charge you **$11 per month** in addition to your current Multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 THIS SHIPPING FEATURE APP IS USED **ONLY FOR FULFILLMENT**.
 
 How to Enable Feature App?

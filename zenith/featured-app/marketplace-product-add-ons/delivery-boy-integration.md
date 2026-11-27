@@ -248,7 +248,7 @@ The Delivery Boy app comes with three distinctive plans i.e. BASIC, PRO & Elite.
 
 **Basic plan** charges **$5/month**:- You can add up to **2 delivery agents** to manage orders in your store.
 
-**Pro plan** charges **$15/month**:- You can add **10 delivery agents** to manage orders in your store.  
+**Max plan** charges **$15/month**:- You can add **10 delivery agents** to manage orders in your store.
   
 **Elite plan** charges **$30/month** :- You can add 30 delivery agents to manage order in your store.
 

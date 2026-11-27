@@ -22,6 +22,8 @@ The **Vamaship** feature app is available only with the Multivendor Max Plan ($
 
 This feature will have an additional charge of **USD 11 per month** over & above your current Multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 **NOTE:**
 
 Access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.

@@ -23,6 +23,8 @@ Seller will provide his store address as the "Store Pickup Address".
 
 This feature app is at the monthly charge of **$11 USD per month** in addition to your current Multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 **Important Note:-** In order to make this feature work please make sure that you are using the [Shipping feature](/zenith/featured-app/overview) of the Multivendor app.
 
  Additional Features

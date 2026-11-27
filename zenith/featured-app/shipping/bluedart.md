@@ -16,6 +16,8 @@ Now, Blue Dart is integrated with the very popular [Multi-vendor Marketplace](/z
 
 This feature of the Multivendor app will charge you a minimal amount of $11 per month over and above your current Multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 BLUEDART SHIPPING FEATURE APP IS AVAILABLE **ONLY FOR FULFILLMENT**.
 
  Points to be Noted
