@@ -588,6 +588,17 @@ markdown: {
           ]
         },
         {
+          text: 'Whitelisted IPs',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              text: 'Whitelisted IPs',
+              link: '/zenith/whitelisted-IPs/whitelisted-IPs'
+            }
+          ]
+        },
+        {
           text: 'Distributed Marketplace',
           collapsible: true,
           collapsed: true,
