@@ -393,6 +393,7 @@ markdown: {
             { text: 'Stripe configuration', link: '/zenith/payment/stripe-configuration' },
             { text: 'Paypal', link: '/zenith/payment/paypal' },
             { text: 'Razorpay-X', link: '/zenith/payment/razorpayx' },
+            { text: 'Mollie Connect', link: '/zenith/payment/mollie-connect' },
             { text: 'Network payout', link: '/zenith/payment/network-payout' },
             { text: 'Seller payment configuration', link: '/zenith/payment/seller-payment-configuration' },
             { text: 'Seller membership payment methods', link: '/zenith/payment/seller-membership-payment-methods' }
@@ -584,6 +585,17 @@ markdown: {
           {text:'Multiple shipping',link:'/zenith/marketplace-shipping/multiple-shipping'},
           {text:'Postcode shipping',link:'/zenith/marketplace-shipping/postcode-shipping'},  
           {text:'Zone wise shipping',link:'/zenith/marketplace-shipping/zone-wise-shipping'},
+          ]
+        },
+        {
+          text: 'Whitelisted IPs',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              text: 'Whitelisted IPs',
+              link: '/zenith/whitelisted-IPs/whitelisted-IPs'
+            }
           ]
         },
         {

@@ -23,6 +23,8 @@ To make the shipping feature work, you need to choose the Shopify store plan whi
 
 THIS SHIPPING FEATURE APP IS USED **ONLY FOR FULFILLMENT**.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
  How to Enable Shiprocket Shipping Feature?
 -------------------------
 To enable the feature app, all you need is to visit the “**Featured Apps**” section of the admin panel and enable it from there.
