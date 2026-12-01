@@ -56,9 +56,9 @@ Now here, we have eleven different **Digital Storage Plans** to choose from:
 
 **NOTE**
 
-Suppose, you are on **PRO** plan of MultiVendor and further you have selected **20 GB digital storage plan** then your total digital storage will become **35 GB**
+Suppose, you are on **Max** plan of MultiVendor and further you have selected **20 GB digital storage plan** then your total digital storage will become **35 GB**
 
-(Free digital storage that you got with PRO plan: 15 GB **+** additional purchased 20 GB).
+(Free digital storage that you got with Max plan: 15 GB **+** additional purchased 20 GB).
 
 Moreover, we will charge you $9/month for the same, deducting this amount as the Usage Charge.
 

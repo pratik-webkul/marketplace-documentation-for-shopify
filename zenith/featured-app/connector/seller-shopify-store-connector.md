@@ -163,7 +163,8 @@ Now, copy the "Secret Key" from the "Credential" section.
 Paste it here in the "Secret Key" block.
 
 [![paste secret key](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sectrekey.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sectrekey.webp)
-And now paste the seller's Shopify store URL here.
+
+And now paste the seller's Shopify store URL here. Please make sure to enter the default Shopify store URL provided by Shopify (e.g., your-store.myshopify.com) instead of your custom domain.
 
 [![store url](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5storeurl.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5storeurl.webp)
 

@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 In [Multivendor Marketplace](/zenith/introduction/) App for Shopify, we have introduced Invoice feature which enables both admin and seller to generate an invoice from their respective ends.
 
-**NOTE:** It is mandatory to have a **Multi-Vendor Marketplace PRO plan** to have the invoice feature.
+**NOTE:** It is mandatory to have a **Multi-Vendor Marketplace Max plan** to have the invoice feature.
 
 The invoice can be generated in three ways:-
 

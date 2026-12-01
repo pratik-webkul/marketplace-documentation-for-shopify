@@ -19,6 +19,8 @@ Accordingly, sellers will manage the fulfillment from their seller panels and ge
 
 This feature App comes with a charge of $11 USD/month over and above your current multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 THE AIRSPEED SHIPPING FEATURE APP IS AVAILABLE **ONLY FOR FULFILLMENT**.
 
  Features

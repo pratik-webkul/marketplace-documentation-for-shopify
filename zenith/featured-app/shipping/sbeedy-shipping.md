@@ -15,6 +15,8 @@ By enabling this feature app, the admin can allow sellers to manage the order fu
 
 **Charges**: This feature app costs you a minimal amount of **$10 per month** over and above your current Multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 Note: Sbeedy shipping is used for both fulfillment and checkout.
 
  How to activate Sbeedy Shipping ?

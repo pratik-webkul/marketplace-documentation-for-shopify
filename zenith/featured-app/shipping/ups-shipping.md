@@ -15,6 +15,8 @@ For this, you need to have a UPS account as you need your account details to con
 
 This feature of the Multivendor app will charge you an additional amount of USD 11 per month over and above your current Multivendor plan.
 
+This feature app is available only with the Multivendor Max Plan ($100/month).
+
 > To make UPS shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 **Important Note**:- “UPS Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “[Shipping” Feature App](/zenith/featured-app/overview) which is **FREE** of cost.”
