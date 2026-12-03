@@ -157,6 +157,10 @@ However, if the product-wise minimum offer price is not configured, then the glo
 
 *   **Commission Calculation on Offer Price**: If the admin enables this configuration, the system calculates the commission based on the offer price instead of the original total price.
 
+*   **Offer** **Expiry:** Admins can enable automatic offer expiry and set a duration of 1–30 days. If the customer does not complete checkout within this period, the associated draft order will be automatically deleted.
+
+![offer expiry](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/mao1-1200x604.webp)
+
 **Form Configuration**
 ----------------------
 
