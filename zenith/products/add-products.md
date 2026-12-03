@@ -58,6 +58,7 @@ _However, if the image is smaller than 500kb, the original quality will be retai
 
 [![upload image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp4.webp)
 
+*   You can now upload and use GIF images in your product media. Along with static images, animated GIFs are supported, allowing you to showcase your products in a more engaging and dynamic way.
 *   Shipping Details:- Enter product **weight**, choose "requires [shipping](/zenith/featured-app/shipping/marketplace-shipping)" in case of normal products & choose a **shipping method** for the product.
 *   Pricing Details:- Enter product **price** & [compare at price](https://help.shopify.com/en/manual/promoting-marketing/discount-codes/sales), if required. Choose to charge tax for the product.
 *   Inventory Details:- Enter **barcode** & product **SKU** to identify & track product inventory or stock.
