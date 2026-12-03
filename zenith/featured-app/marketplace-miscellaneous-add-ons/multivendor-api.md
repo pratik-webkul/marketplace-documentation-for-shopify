@@ -59,7 +59,8 @@ Click the **ENABLE** button to activate the Multi-vendor API feature app.
 > 2\. The API rate limit is 2 API calls per second
 
  API Doc
--------------
+------------
+
 API Doc includes all the URLs listed in POST, GET, PUT & DELETE method.
 
 **POST Method** of the API is where developers can interface with other API or system to get the desired outcome. It is more often utilized to create new resources.
@@ -70,41 +71,43 @@ API Doc includes all the URLs listed in POST, GET, PUT & DELETE method.
 
 **DELETE Method** of API is to delete resources from the database.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-mvmapi-2019-07-31_2_45](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/api.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/api.webp)
+![apiv3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/api3.webp)
 
 **Base URL**: [https://mvmapi.webkul.com/api/v3/](https://mvmapi.webkul.com/api/v3/)
 
- How to Add Users?
---------------
+How to Add Users?
+------------------
+
 As soon as you enable the Multi-vendor API feature app, the **Multi-vendor API** menu gets reflected in the side menu of the admin panel.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_2_50-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapione.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapione.webp)
+![apiv3 image1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapione-1200x606.webp)
 
 Clicking this button, You will be redirected to the API Credentials section. Just click the "**Add User**" button & fill the details to add users & assign permissions to them.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_2_56](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwo.webp)
+![apiv3 img2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapitwo-1200x606.webp)
 
 Clicking the **Add User** button, you need to fill the User details such as User name, user email, and password.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_3_16](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithree-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithree-1.webp)
+![apiv3 img3](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapithree-1-1200x606.webp)
 
 Now, click the **Continue** button to set the resource permission for the API. Click the checkboxes to assign permission to the users for various resources.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_3_23](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifour.webp)
+![apiv3 img4](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapifour-1200x606.webp)
 
 Now, click the **Save** button to save the settings.
 
 This way, you can add user & assign certain permissions to let him/her access the Multi-vendor API. You can anytime **disable** or **revoke** the user as per the requirement.
 
-[![added user](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifive.webp)
+![apiv3 img5](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapifive-1200x606.webp)
 
 Now, let's see how the marketplace sellers will get access to multi-vendor APIs.
 
  How to Allow Sellers to Get Access to APIs?
------------------
+-------------------------
+
 #### **ADMIN PANEL**
 
-With this new API Version 3, You can allow sellers to get the API credentials & let them access Multi-vendor APIs with limited permissions.
+You can allow sellers to get the API credentials & let them access Multi-vendor APIs with limited permissions.
 
 You need to follow the below-given steps:-
 
@@ -112,16 +115,16 @@ You need to follow the below-given steps:-
 *   Click the **Seller Listing** menu.
 *   Select the seller to which you want to permit the API access.
 
-[![select sellers](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapisix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapisix.webp)
+![apiv3 img6](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapisix-1200x606.webp)
 
 *   Visiting the Edit Seller section of the app, scroll down to the bottom to get the option to Generate API credentials for your sellers.
 *   Click the **Generate API Credentials** button & generate the tokens to access the APIs.
 
-[![generate credentails](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapiseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapiseven.webp)
+![apiv3 img7](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapiseven-1200x606.webp)
 
 As soon as the admin clicks the Generate API credentials button, a pop-up appears and you will be asked to set resource permissions for your sellers. Enable the **checkbox** to assign permission.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_11_20](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieight-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieight-1.webp)
+![apiv3 img8](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapieight-1-1200x606.webp)
 
 Clicking the **Save** button, a unique access token gets generated for the seller that will reflect at the seller side too.
 
@@ -129,11 +132,11 @@ Now, once you generate the credentials & enable the checkbox "**Send Notificatio
 
 Later if required, admin can update the token. He needs to click the "**Update Permissions**" button and then, click the "**Save**" button to get a new access token.
 
-[![token](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapinine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapinine.webp)
+![apiv3 img9](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapinine-1200x606.webp)
 
 Now, click the **SAVE** button.
 
-[![permission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapiten.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapiten.webp)
+![apiv3 img0](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapiten-1200x606.webp)
 
 > **POINT TO BE NOTED**
 > 
@@ -143,7 +146,7 @@ Now, click the **SAVE** button.
 
 You will have the option to configure the email from the "Mail Configuration" menu of the app.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_11_24](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieleven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieleven.webp)
+![apiv3 img11](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapieleven-1200x606.webp)
 
 This way, you can generate API credentials for the sellers.
 
@@ -152,11 +155,11 @@ This way, you can generate API credentials for the sellers.
 
 To get the API credentials, the seller needs to visit his "**My Account**" section of his/her seller panel. 
 
-[![Seller end-My Account](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwelve.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwelve.webp)
+![apiv3 img12](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapitwelve-1200x606.webp)
 
 In the **My Account** section, the seller will get the API credentials. 
 
-[![Api credential for sellers](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithirteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithirteen.webp)
+![apiv3 img13](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapithirteen-1200x606.webp)
 
 Now, the seller will get the Multi-vendor API access to check the response of certain actions. 
 
@@ -174,8 +177,8 @@ Refresh Token Validity:-
 > The refresh token will be valid for  
 > **2 YEARS** for both Users & Sellers.
 
-### How to check the response?
-
+ How to check the response?
+----------------------
 Using the provided API credentials, both users and sellers can check responses for specific actions performed in the app.
 
 After you share the API documentation with the user or seller, they can view the responses by following these steps:
@@ -183,28 +186,28 @@ After you share the API documentation with the user or seller, they can view the
 1.  Open the API documentation.
 2.  Click the **Authorize** button.
 
-[![AwesomeScreenshot-mvmapi-webkul-2019-08-01_12_28](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/apiv3-2-1200x574.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/apiv3-2-1200x574.webp)
+![apiv3 ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/ap1.webp)
 
 *   Clicking the Authorize button, get the option to enter the value as **Bearer {access\_token}** and click the **Authorize** button.  
     **NOTE**: The value that needs to be entered in the box: **Bearer {access\_token}**. You need to add 'Bearer' prior to the access token. Here is an example: **Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9**
 
-[![AwesomeScreenshot-mvmapi-webkul-2019-08-01_12_35](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api2-1-1200x574.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api2-1-1200x574.webp)
+![apiv3 img15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/ap2.webp)
 
 *   Click the **Done** button.
 
-[![AwesomeScreenshot-mvmapi-webkul-2019-08-01_12_36](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api3-1-1200x574.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api3-1-1200x574.webp)
+![apiv3 img216](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api3-1-1200x574.webp)
 
 *   Now, the seller/user will open any of the resources to check the response.
 
-[![AwesomeScreenshot-mvmapi-webkul-2019-08-01_12_42](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api4-1-1200x574.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api4-1-1200x574.webp)
+![apiv3 img17](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/ap3.webp)
 
 *   Click the **Try it out** button to check the action.
 
-[![AwesomeScreenshot-mvmapi-webkul-2019-08-01_12_40-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api5-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api5-1.webp)
+![apiv3 img18](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/ap4.webp)
 
 *   Lastly, click the **Execute** button.
 
-[![AwesomeScreenshot-mvmapi-webkul-2019-08-01_12_44](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api6-1-1200x574.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/v3api6-1-1200x574.webp)
+![apiv3 img19](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/ap5.webp)
 
 This way, the seller/user can get the response for different actions performed in the app.
 
