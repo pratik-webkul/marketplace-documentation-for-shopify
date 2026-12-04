@@ -50,19 +50,24 @@ Eligibility for a product to be imported into the multivendor app as well as on 
 *   The product should not be "**downloadable"** or **"virtual**".
 *   The product should be "**purchasable**" (Product should have quantity OR price).
 *   The Multi-vendor Marketplace app **server IPs must be whitelisted** -
-*   54.255.33.47
-*   18.138.8.137
-*   47.129.250.24
-*   54.179.1.53
-*   18.136.7.41
-*   13.229.6.57
-*   18.138.9.81
-*   52.74.127.6
-*   13.228.91.147
-*   13.250.79.108
-*   13.229.100.249
-*   52.220.12.7
-*   3.1.34.177
+
+Please whitelist all the following IP addresses at your end:
+
+```text
+13.215.19.53
+52.77.24.38
+47.130.200.126
+54.179.198.108
+18.138.9.81
+13.229.6.57
+52.74.127.6
+18.136.7.41
+13.228.91.147
+52.220.12.7
+13.229.100.249
+13.250.79.108
+3.1.34.177
+```
 
 **Important Note:-** Please make sure that the Woocommerce Store URL of Your seller is accessible from the code end i.e.
 

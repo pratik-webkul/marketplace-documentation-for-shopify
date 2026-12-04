@@ -23,7 +23,7 @@ This guide explains how to configure the Network International payout method in 
 First, the admin needs to enable the Network Payout feature app from the Feature Apps section.
 
 >  **Note:**  
-> The Network Payout feature app costs **$10/month**, which will be charged in addition to your existing Multivendor Marketplace app plan.
+> The Network Payout feature app costs **$11/month**, which will be charged in addition to your existing Multivendor Marketplace app plan.
 
 # Steps
 
@@ -36,7 +36,7 @@ First, the admin needs to enable the Network Payout feature app from the Feature
 3. Click **Enable** to activate the feature.
 
 
-![Network Payout Feature App](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/networkapp.webp)
+![Network Payout Feature App](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/network.webp)
 
 
 ## Step 2: Configure Network International Payment
