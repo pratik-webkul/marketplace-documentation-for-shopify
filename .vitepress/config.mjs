@@ -533,6 +533,7 @@ markdown: {
                 { text: 'Product expiry', link: '/zenith/featured-app/marketplace-product-add-ons/product-expiry' },
                 { text: 'Product feed', link: '/zenith/featured-app/marketplace-product-add-ons/product-feed' },
                 { text: 'Product review', link: '/zenith/featured-app/marketplace-product-add-ons/product-review' },
+                { text: 'Size Chart', link: '/zenith/featured-app/marketplace-product-add-ons/size-chart' },
                 { text: 'Slot pricing', link: '/zenith/featured-app/marketplace-product-add-ons/slot-pricing' },
                 { text: 'Sponsored product', link: '/zenith/featured-app/marketplace-product-add-ons/sponsored-product' },
                 { text: 'Stock management', link: '/zenith/featured-app/marketplace-product-add-ons/stock-management' }
