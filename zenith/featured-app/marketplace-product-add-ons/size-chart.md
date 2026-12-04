@@ -7,7 +7,9 @@ author: Chirag Tyagi
 # User Guide for Size Chart
 
 
-# Introducing Size Chart Feature App for Shopify Multivendor Marketplace
+
+Introducing Size Chart Feature App for Shopify Multivendor Marketplace
+---------------------------
 
 Choosing the right size is an important part of the online shopping experience, especially for fashion, apparel, footwear, and other size-dependent products. Customers often struggle to determine which size will fit them best, leading to confusion, incorrect purchases, and product returns.
 
