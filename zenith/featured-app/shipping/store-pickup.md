@@ -351,6 +351,30 @@ This will allow customers to choose their delivery preference while placing bid 
 [![screenshot_1684843718486-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/screenshot_1684843718486-1-1200x619.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/screenshot_1684843718486-1-1200x619.png)
 
 
+Add Custom Display Format for Store Pickup Location Dropdown
+-------------------------
+
+A new **Display Customized Address** option has been introduced for the Store Pickup Location dropdown. This option allows you to customize how the store pickup address appears on the storefront.
+
+You can select and arrange the available address fields according to your requirements to create a customized address format.
+
+### Steps to Configure
+
+1. Navigate to **Multivendor Admin Panel > Store Pickup Configuration**.
+2. Go to the **Display Address** section.
+3. Select the **Display Customized Address** option.
+4. Edit the **Customized Address Format** field as per your requirements by selecting the required address instances.
+
+**Admin Panel View:**
+
+![Custom Address Format Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/storepickup.webp)
+
+### Storefront View
+
+Once configured, the store pickup locations will display the address in the customized format selected by the admin.
+
+![Storefront View](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/storepickupstorefront.webp)
+
 
 ### SCHEDULE DEMO
 
