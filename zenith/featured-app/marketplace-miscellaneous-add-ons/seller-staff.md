@@ -166,6 +166,16 @@ This enhancement provides greater flexibility in managing staff access and helps
 
 ![Full Access Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellerstaff.webp)
 
+## Toggle Option to Send Emails to the Seller's Staff
+
+The admin can enable or disable the **Send Email to Seller's Staff** option available under the Seller Email Template settings.
+
+When enabled, the selected email notifications will also be sent to the seller's staff members in CC, along with the seller.
+
+This option is **disabled by default**.
+
+![Send Email to Seller's Staff](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerstaff.webp)
+
 ### Demo Details
 
 Follow the below links to use the demo of Multivendor Marketplace app for Shopify:
