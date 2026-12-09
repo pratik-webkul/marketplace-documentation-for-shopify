@@ -339,6 +339,36 @@ After entering the credentials, save the configuration.
 
 Square will now be configured as the payment method for seller memberships.
 
+3D Secure Authentication in Seller Membership Stripe Subscription Flow
+----------------------------
+
+This option allows you to process seller membership subscription payments through the Stripe Checkout page.
+
+- When enabled, sellers are redirected to the Stripe Checkout page to complete their membership payment.
+- If required, the card issuer's 3D Secure (3DS) authentication challenge is displayed during the payment process.
+- When disabled, the existing membership payment flow remains in use.
+
+After enabling or disabling this option, click **Save** to apply the changes.
+
+![Stripe Payment Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/onestripepay.webp)
+
+![Stripe Checkout Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/twostripepay.webp)
+
+### Steps to Configure Stripe Connect
+
+Follow these steps to configure Stripe Connect:
+
+1. Navigate to **Multivendor Admin Panel > Orders > Checkout Payment Method**.
+2. Open the **Credentials** section.
+3. Fill out all the required fields.
+4. Finally, click **Save Changes** to save the configuration.
+
+![Stripe Credentials Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/threestripepay.webp)
+
+For more information, kindly refer to the following blog:
+
+[Shopify Multi Vendor Marketplace – Stripe Connect Integration](https://webkul.com/blog/shopify-multi-vendor-marketplace-stripe-connect-integration/)
+
 
 ### SCHEDULE DEMO
 
