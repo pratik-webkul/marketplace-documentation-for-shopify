@@ -11,40 +11,44 @@ author: Chirag Tyagi
 
 Using this integration, you can display a live chat widget on your storefront. The customers can connect with the sellers on the runtime and get their queries resolved.
 
-## ChatWhizz Registration for Seller buyer chat
+To use it, you need to install the **Chatwhizz Live Chat** app from the Shopify App Store, select the **Seller Buyer Chat** mode and choose a membership plan.
 
-**How to get registered on ChatWhizz(Registration Process)**  
-  
-For registration on chatwhizz kindly check this [link](https://chatwhizz.com/).
+Once the chat is activated, the add-on can be configured in the MultiVendor Marketplace admin panel, allowing the chat widget to be enabled on your storefront.
 
-Once you open the link you need to signup by clicking on the **sign up for free** button.
+**Additionally,** the integration includes an **AI-powered Auto Bot Response** feature that automatically handles product-related and order-related customer queries.  
 
-![c1-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/06/c1-1-1200x811.png)
+**With this feature enabled,** whenever a customer opens the chat, the bot can automatically respond to product-related and order-related queries.
 
-Thereafter, you need to enter the email and your workspace URL.
+**As a result,** customers can receive instant assistance without having to wait for a seller or operator to become available.
 
-**Email-** Your active email so that you can easily receive emails related to the ChatWhizz account.
+**Moreover,** as the bot uses **ChatGPT**, you only need to add your OpenAI API key to the ChatWhizz panel to enable this feature.
 
-**Workspace URL-** Enter the domain name that you would like for your chatwhizz account. It should be alphanumeric.
+In this blog, we will go through all the steps one by one.
 
-Workspace URL must not have empty space.
+## ChatWhizz installation for Seller-Buyer chat
 
-**Choose country:** Select your country to continue.
+To get started, first search for **ChatWhizz Live Chat** in the Shopify App Store. Then, click on **Install** to proceed with the installation.
 
-![Country](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/06/chatwhiz1-1200x857.webp)
+![install](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/chatwhizzinstall1-1200x571.webp)
 
-**Once you click “Create Account,” you’ll see two options appear. You have to choose Seller-Buyer Chat .**
+Once the app is installed, you will see the **Choose Your Chat Mode** screen with two options.
 
-The system selects Organization Chat by default, but you need to switch to Seller-Buyer Chat here .
+*   **Live Chat Support:** This is the default option.
+*   **Seller-Buyer Chat:** Customers chat directly with individual sellers. It is ideal for the Webkul Multivendor Marketplace.
 
-![SELLER BUYER REGISTRATION](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/sellerbuyerreg-1200x943.webp)
+You need to select **Seller-Buyer Chat** here and click on **Continue to Setup**.
 
-After that, you need to select the plan as per your organizational need, as ChatWhizz is the subscription-based platform where you need to select the plan.
+![chat mode](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/choosethechatmode22-1200x571.webp)
 
-![seller buyer plan ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellerbuyer1.webp)
+After that, the plan that best suits your requirements can be selected.
 
-Once you select the plan you will be redirected to the home page of seller buyer chat .
+![Plans](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/membershipplans3-1200x563.webp)
 
+Once you select the plan, you will see the **Seller-Buyer Chat Activated** message on the screen.
+
+![Chat activated](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/chatwhizzloginsellerbuyerchatactivated4-1200x571.webp)
+
+After clicking **Login to the ChatWhizz Admin Portal**, you will then be redirected to the seller-buyer chat homepage.
 ![seller buyer dashborad](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/sellerbuyerdash-1200x857.webp)
 
 ## Installation at Multivendor Marketplace End: Seller-Buyer Chat Add-on
