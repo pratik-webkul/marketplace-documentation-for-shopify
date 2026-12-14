@@ -444,6 +444,14 @@ The seller collection page will look similar to the seller profile page:
 *   In case you are not finding this button then kindly wait as it takes a little time to create a collection at the Shopify end.
 
 [![create-collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)
+
+## Display Supported Image Formats for Seller Portal Favicon Upload 
+
+The admin can upload or update the favicon icon displayed on the seller pages using the **Choose Favicon** option.
+
+The favicon must be **32 × 32 pixels** and in **ICO or PNG** format.
+
+![Favicon Icon](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/faviconicon.webp)
  
 ### SCHEDULE DEMO
 

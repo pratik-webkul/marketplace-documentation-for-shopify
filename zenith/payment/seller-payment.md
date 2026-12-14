@@ -348,6 +348,21 @@ Once the seller clicks **Request Payment**, an **email notification is automatic
 
 The admin can then review the request and proceed with the payment release as required.
 
+## Export Payout Option for Seller Payment Details
+
+We have introduced a new **Export Payouts** option on the **Seller Payment Details** page in the Admin Panel.
+
+### Steps to Export Payout Details
+
+1. Navigate to **Multivendor Admin Panel > Seller Payment Details**.
+2. Locate the **Transaction Details** section on the Seller Payment Details page.
+3. Select the desired start date in the **From** field and the end date in the **To** field.
+4. Click **Export Payouts** to download the payout details for the selected date range.
+
+Using this option, the Admin can select a specific date range (From–To) and export the seller's payout details for that period. This makes it easier to access, track, and maintain seller payout records.
+
+![Export Payouts](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportpayout.webp)
+
 ### SCHEDULE DEMO
 
 [Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)

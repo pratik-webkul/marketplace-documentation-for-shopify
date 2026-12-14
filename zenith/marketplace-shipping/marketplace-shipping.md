@@ -278,6 +278,16 @@ Now, you can easily export seller details associated with a particular shipping 
 
 [![export details ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/30sellerexport.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/30sellerexport.webp)
 
+## Shipping Address Update Before Order Fulfillment
+
+A new option allows the admin to update the shipping address of an order until it is fulfilled.
+
+Enable **“Enable updation in shipping address before order fulfillment”** from **Order Configuration** to make this functionality available for your sellers.
+
+![update shipping address](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/usa1-1200x604.webp)
+
+![usa1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/usa2-1200x364.webp)
+
 Seller Panel: Shipping Configuration
 ------------------------------------
 
