@@ -1311,7 +1311,7 @@ This opens the seller’s public store view inside the app.
 5. **Click on the “Reviews” Tab**  
 Once you're on the seller profile page, switch to the “Reviews” tab to see all the customer feedback for that seller sorted and displayed in an easy-to-read format.
 
-[![sp1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/orderamount.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/orderamount.webp)
+
 
 [![sp2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/viewinstore.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/viewinstore.webp)
 

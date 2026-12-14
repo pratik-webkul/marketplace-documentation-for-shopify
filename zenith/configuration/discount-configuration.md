@@ -52,6 +52,15 @@ Set the start and end dates to define the validity period of the discount, then 
 
 The seller will see all the discounts added to their store in the Discount section.
 
+## Discount Option on the Seller End
+
+The **Only Apply Discount Once Per Order** checkbox allows sellers to control how fixed-amount discounts are applied.
+
+- **Enabled:** The discount is applied only once per order, regardless of the product quantity.
+- **Disabled:** The discount is applied separately to each unit based on the product quantity.
+
+![Discount Option](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/discount.webp)
+
  Create Discounts On Order
 -----------------------------
 The admin needs to follow the steps to create discounts on overall orders.

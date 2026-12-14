@@ -73,6 +73,75 @@ Once you create the 'Make an Offer' product, the system lists it on the 'Product
 
  Front End Display
 ------------
+
+## New Make an Offer Frontend Extensions
+
+We have introduced new frontend extensions for the **Make an Offer** feature, allowing you to display the Make an Offer widget directly on your Shopify product pages and customer account pages.
+
+With these extensions, customers can easily submit their offers without navigating to a separate page.
+
+### 1. Add the Make an Offer Widget to the Product Page
+
+You can display the Make an Offer widget directly on your Shopify product page using the Shopify Theme Editor.
+
+Follow these steps:
+
+1. Open your Shopify Admin panel.
+2. Navigate to **Online Store > Themes**.
+3. Click **Customize** to open the Theme Editor.
+4. From the top page selector, select **Products > Default Product** (or your desired product template).
+![Select product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extcustomeraccount.webp)
+
+5. Click **Add Block** in the product information section.
+6. Select the **Product Make an Offer** block.
+7. Position the block wherever you want it to appear on the product page.
+![Make an offer block](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extproduct.webp)
+
+8. Click **Save** to apply the changes.
+
+Once added, customers can view the Make an Offer widget directly on the product page and submit their offers.
+
+### 2. Add the Make an Offer Widget to the Customer Account Page
+
+You can also display the Make an Offer widget on the customer account profile page using the Checkout UI Extension.
+
+Follow these steps:
+
+1. Open your Shopify Admin panel.
+2. Navigate to **Online Store > Themes > Customize**.
+3. From the top page selector, select **Checkout and Customer Accounts**.
+![Customer](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extcustomeraccount.webp)
+
+![add block](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extaddcustomeraccountuiblock.webp)
+
+4. Open the customer account profile page.
+![profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extprofile.webp)
+
+5. Click **Add Block** in the available extension section.
+
+6. Select the **Make an Offer** block.
+7. Position the block as required on the profile page.
+![Make an offer](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extaddaccountpage.webp)
+
+8. Click **Save** to apply the changes.
+![block added](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/extsave.webp)
+
+The Make an Offer widget will now be available directly on the customer account profile page.
+
+### 3. Hide Add to Cart Button and Product Price
+
+You can now control the visibility of the **Add to Cart button** and **Product Price** directly through the Make an Offer app configuration.
+
+![config](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/configg.webp)
+
+Instead of making manual theme changes, you can manage these display settings directly from the app configuration.
+
+This gives you greater flexibility to customize your product page according to your Make an Offer workflow.
+
+
+
+## Old flow.
+
 In order to apply this “Make an offer” feature on the products, seller end and on the customer end, simply copy and paste the following codes in the respective liquid files on your Shopify store.
 
 1. To display the “Make an offer” button on the front end
@@ -156,6 +225,10 @@ If customers agree to buy for 90$ then they can accept. And if not, they can den
 However, if the product-wise minimum offer price is not configured, then the global minimum offer price will be applied.
 
 *   **Commission Calculation on Offer Price**: If the admin enables this configuration, the system calculates the commission based on the offer price instead of the original total price.
+
+*   **Offer** **Expiry:** Admins can enable automatic offer expiry and set a duration of 1–30 days. If the customer does not complete checkout within this period, the associated draft order will be automatically deleted.
+
+![offer expiry](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/mao1-1200x604.webp)
 
 **Form Configuration**
 ----------------------
