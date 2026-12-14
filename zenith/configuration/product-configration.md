@@ -402,7 +402,6 @@ Once enabled:
 Sellers will not be able to delete the entire product.
 Sellers will be allowed to delete individual variants from the product.
 If a product has only one variant, the seller will not be allowed to delete that variant, as deleting the only variant would effectively remove the entire product.
-isko bhi kro
 
 
 ## Allow Seller to Delete Variants
