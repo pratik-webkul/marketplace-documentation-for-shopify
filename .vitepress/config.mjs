@@ -3,6 +3,7 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base : '/',
+  srcExclude: ['AGENTS.md', '.agents/**'],
   lang: 'en',
   title: 'Multivendor Marketplace For Shopify',
   description: 'This is the documentation regading webkul multivendor marketplace for shopify',
@@ -290,12 +291,16 @@ markdown: {
     sidebar: {
       '/zenith/': [
         {
-          text: 'Introduction',
-          collapsible: true,
+          text: 'Getting Started',
           collapsed: false,
           items: [
-            { text: 'Getting Started', link: '/zenith/introduction/' },                     
-            { text: 'Overview', link: '/zenith/introduction/overview' }                  
+            { text: 'Overview', link: '/zenith/introduction/' },
+            { text: 'Find login & signup URLs', link: '/zenith/introduction/seller-urls' },
+            { text: 'White-label seller & API URLs', link: '/zenith/introduction/custom-domains' },
+            { text: 'Seller pages & storefront links', link: '/zenith/introduction/storefront-links' },
+            { text: 'Design login & signup pages', link: '/zenith/introduction/seller-design' },
+            { text: 'Set up reCAPTCHA', link: '/zenith/introduction/recaptcha' },
+            { text: 'Pause your plan', link: '/zenith/introduction/pause-plan' },
           ]
         },
         // {
@@ -759,17 +764,18 @@ markdown: {
             }
           ]
         },
-        {
-          text: 'Subscription Pause',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Subscription Pause',
-              link: '/zenith/subscription-plan/subscription-plan'
-            }
-          ]
-        },
+        // Merged into Getting Started → Pause your plan. Keep the original route for bookmarks.
+        // {
+        //   text: 'Subscription Pause',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Subscription Pause',
+        //       link: '/zenith/subscription-plan/subscription-plan'
+        //     }
+        //   ]
+        // },
         // {
         //   text: 'Ask a Question',
         //   collapsible: true,

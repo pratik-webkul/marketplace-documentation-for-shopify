@@ -1,0 +1,103 @@
+/* Shared line icons for sidebar headings and topic links. */
+#VPSidebarNav {
+  --icon-overview: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'/%3E%3C/svg%3E");
+  --icon-link: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-2 2 M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l2-2'/%3E%3C/svg%3E");
+  --icon-globe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a9 9 0 11-18 0 9 9 0 0118 0 M3 12h18 M12 3q-8 9 0 18 8-9 0-18'/%3E%3C/svg%3E");
+  --icon-shop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10v11h16V10 M2 9l3-6h14l3 6q-3 5-7 0-3 5-6 0-4 5-7 0 M9 21v-6h6v6'/%3E%3C/svg%3E");
+  --icon-edit: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 16L17 3l4 4L8 20l-5 1z M14 6l4 4'/%3E%3C/svg%3E");
+  --icon-shield: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M8 12l3 3 5-6'/%3E%3C/svg%3E");
+  --icon-pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 12a10 10 0 11-20 0 10 10 0 0120 0 M9 9v6 M15 9v6'/%3E%3C/svg%3E");
+  --icon-book: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 3h6a3 3 0 013 3v15q-2-2-4-2H3V3z M13 6q0-3 4-3h4v16h-5l-3 2'/%3E%3C/svg%3E");
+  --icon-settings: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6h4m4 0h10M3 18h10m4 0h4M7 3v6h4V3z M13 15v6h4v-6z'/%3E%3C/svg%3E");
+  --icon-seller: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 8a4 4 0 11-8 0 4 4 0 018 0M4 21a8 7 0 0116 0'/%3E%3C/svg%3E");
+  --icon-product: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5M12 12v10'/%3E%3C/svg%3E");
+  --icon-order: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h14v17l-4-2-3 2-3-2-4 2z M9 9h6M9 13h5'/%3E%3C/svg%3E");
+  --icon-document: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h8l4 4v14H6z M9 12h6M9 16h5'/%3E%3C/svg%3E");
+  --icon-percent: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19L19 5 M9 6a3 3 0 11-6 0 3 3 0 016 0 M21 18a3 3 0 11-6 0 3 3 0 016 0'/%3E%3C/svg%3E");
+  --icon-payment: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5h20v14H2z M2 10h20 M6 15h4'/%3E%3C/svg%3E");
+  --icon-mail: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5h20v14H2z M2 5l10 8 10-8'/%3E%3C/svg%3E");
+  --icon-upgrade: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21V3 M4 11l8-8 8 8 M5 20h14'/%3E%3C/svg%3E");
+  --icon-apps: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 17h7 M17.5 14v7'/%3E%3C/svg%3E");
+  --icon-truck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 17V5h12v12H8 M14 9h5l3 4v4h-2 M14 17h2 M8 17a2 2 0 11-4 0 2 2 0 014 0 M20 17a2 2 0 11-4 0 2 2 0 014 0'/%3E%3C/svg%3E");
+  --icon-pin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22S4 14 4 9a8 8 0 1116 0c0 5-8 13-8 13 M15 9a3 3 0 11-6 0 3 3 0 016 0'/%3E%3C/svg%3E");
+  --icon-calendar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4'/%3E%3C/svg%3E");
+  --icon-storage: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5a9 3 0 1018 0 9 3 0 10-18 0 M3 5v14a9 3 0 0018 0V5 M3 12a9 3 0 0018 0'/%3E%3C/svg%3E");
+  --icon-chart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18 M7 16v-5 M12 16V5 M17 16V8'/%3E%3C/svg%3E");
+  --icon-hammer: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21l10-10 M7 6l5-5 10 10-5 5z M13 21h9'/%3E%3C/svg%3E");
+  --icon-briefcase: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 7h20v13H2z M8 7V4h8v3 M2 12h20 M12 11v3'/%3E%3C/svg%3E");
+  --icon-people: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 8a4 4 0 11-8 0 4 4 0 018 0 M2 21a7 7 0 0114 0 M16 4a4 4 0 010 8 M17 15q5 0 5 6'/%3E%3C/svg%3E");
+}
+
+.group:has(a[href*="/zenith/introduction/"]) { --section-icon: var(--icon-book); }
+.group:has(a[href*="/zenith/configuration/"]) { --section-icon: var(--icon-settings); }
+.group:has(a[href*="/zenith/seller/"]) { --section-icon: var(--icon-seller); }
+.group:has(a[href*="/zenith/products/"]) { --section-icon: var(--icon-product); }
+.group:has(a[href*="/zenith/order/"]) { --section-icon: var(--icon-order); }
+.group:has(a[href*="/zenith/commission/"]) { --section-icon: var(--icon-percent); }
+.group:has(a[href*="/zenith/payment/"]) { --section-icon: var(--icon-payment); }
+.group:has(a[href*="/zenith/mail-configuration/"]) { --section-icon: var(--icon-mail); }
+.group:has(a[href*="/zenith/upgraded-features/"]) { --section-icon: var(--icon-upgrade); }
+.group:has(a[href*="/zenith/featured-app/"]) { --section-icon: var(--icon-apps); }
+.group:has(a[href*="/zenith/marketplace-shipping/"]) { --section-icon: var(--icon-truck); }
+.group:has(a[href*="/zenith/whitelisted-IPs/"]) { --section-icon: var(--icon-shield); }
+.group:has(a[href*="/zenith/distributed-marketplace/"]) { --section-icon: var(--icon-globe); }
+.group:has(a[href*="/zenith/hyperlocal-marketplace/"]) { --section-icon: var(--icon-pin); }
+.group:has(a[href*="/zenith/digital-marketplace/"]) { --section-icon: var(--icon-book); }
+.group:has(a[href*="/zenith/B2B-marketplace/"]) { --section-icon: var(--icon-briefcase); }
+.group:has(a[href*="/zenith/C2C-marketplace/"]) { --section-icon: var(--icon-people); }
+.group:has(a[href*="/zenith/auction-marketplace/"]) { --section-icon: var(--icon-hammer); }
+.group:has(a[href*="/zenith/service-based-marketplace/"]) { --section-icon: var(--icon-calendar); }
+.group:has(a[href*="/zenith/crowdfunding-marketplace/"]) { --section-icon: var(--icon-chart); }
+.group:has(a[href*="/zenith/freelancing-marketplace/"]) { --section-icon: var(--icon-briefcase); }
+.group:has(a[href*="/zenith/creator-&-print-on-demand-marketplace/"]) { --section-icon: var(--icon-edit); }
+.group:has(a[href*="/zenith/digital-storage/"]) { --section-icon: var(--icon-storage); }
+
+/* Older browsers without :has() use the configured section order. */
+@supports not selector(:has(*)) {
+  #VPSidebarNav > .group:nth-of-type(1) { --section-icon: var(--icon-book); }
+  #VPSidebarNav > .group:nth-of-type(2) { --section-icon: var(--icon-settings); }
+  #VPSidebarNav > .group:nth-of-type(3) { --section-icon: var(--icon-seller); }
+  #VPSidebarNav > .group:nth-of-type(4) { --section-icon: var(--icon-product); }
+  #VPSidebarNav > .group:nth-of-type(5) { --section-icon: var(--icon-order); }
+  #VPSidebarNav > .group:nth-of-type(6) { --section-icon: var(--icon-percent); }
+  #VPSidebarNav > .group:nth-of-type(7) { --section-icon: var(--icon-payment); }
+  #VPSidebarNav > .group:nth-of-type(8) { --section-icon: var(--icon-mail); }
+  #VPSidebarNav > .group:nth-of-type(9) { --section-icon: var(--icon-upgrade); }
+  #VPSidebarNav > .group:nth-of-type(10) { --section-icon: var(--icon-apps); }
+  #VPSidebarNav > .group:nth-of-type(11) { --section-icon: var(--icon-truck); }
+  #VPSidebarNav > .group:nth-of-type(12) { --section-icon: var(--icon-shield); }
+  #VPSidebarNav > .group:nth-of-type(13) { --section-icon: var(--icon-globe); }
+  #VPSidebarNav > .group:nth-of-type(14) { --section-icon: var(--icon-pin); }
+  #VPSidebarNav > .group:nth-of-type(15) { --section-icon: var(--icon-book); }
+  #VPSidebarNav > .group:nth-of-type(16) { --section-icon: var(--icon-briefcase); }
+  #VPSidebarNav > .group:nth-of-type(17) { --section-icon: var(--icon-people); }
+  #VPSidebarNav > .group:nth-of-type(18) { --section-icon: var(--icon-hammer); }
+  #VPSidebarNav > .group:nth-of-type(19) { --section-icon: var(--icon-calendar); }
+  #VPSidebarNav > .group:nth-of-type(20) { --section-icon: var(--icon-chart); }
+  #VPSidebarNav > .group:nth-of-type(21) { --section-icon: var(--icon-briefcase); }
+  #VPSidebarNav > .group:nth-of-type(22) { --section-icon: var(--icon-edit); }
+  #VPSidebarNav > .group:nth-of-type(23) { --section-icon: var(--icon-storage); }
+}
+
+.link[href*="analytics" i] { --topic-icon: var(--icon-chart); }
+.link[href*="auth" i] { --topic-icon: var(--icon-shield); }
+.link[href*="notification" i] { --topic-icon: var(--icon-mail); }
+.link[href*="shipping" i] { --topic-icon: var(--icon-truck); }
+.link[href*="booking" i] { --topic-icon: var(--icon-calendar); }
+.link[href*="profile" i] { --topic-icon: var(--icon-seller); }
+.link[href*="payment" i] { --topic-icon: var(--icon-payment); }
+.link[href*="discount" i] { --topic-icon: var(--icon-percent); }
+.link[href*="invoice" i] { --topic-icon: var(--icon-order); }
+.link[href*="url" i] { --topic-icon: var(--icon-link); }
+.link[href*="design" i] { --topic-icon: var(--icon-edit); }
+.link[href*="configuration" i] { --topic-icon: var(--icon-settings); }
+.link[href*="terms" i] { --topic-icon: var(--icon-document); }
+.link[href*="currency" i] { --topic-icon: var(--icon-payment); }
+.link[href*="login" i] { --topic-icon: var(--icon-shield); }
+.link[href$="/zenith/introduction/"] { --topic-icon: var(--icon-overview); }
+.link[href*="/zenith/introduction/seller-urls"] { --topic-icon: var(--icon-link); }
+.link[href*="/zenith/introduction/custom-domains"] { --topic-icon: var(--icon-globe); }
+.link[href*="/zenith/introduction/storefront-links"] { --topic-icon: var(--icon-shop); }
+.link[href*="/zenith/introduction/seller-design"] { --topic-icon: var(--icon-edit); }
+.link[href*="/zenith/introduction/recaptcha"] { --topic-icon: var(--icon-shield); }
+.link[href*="/zenith/introduction/pause-plan"] { --topic-icon: var(--icon-pause); }

@@ -1,3 +1,4 @@
+@import './topics.css';
 #google_translate_element {
   display: flex;
   align-items: center;
@@ -46,17 +47,10 @@ body {
   --vp-c-brand-3: #0c7484;
 }
 
-/* Active sidebar/nav item */
-.VPNavBarMenuLink.active,
-.VPSidebarItem.is-active > .item .link,
-.VPSidebarItem .link.active {
+.VPNavBarMenuLink.active {
   color: #0c7484 !important;
 }
 
-/* Left border / highlight */
-.VPSidebarItem.is-active > .item .indicator {
-  background-color: #0c7484 !important;
-}
 /* Right side outline links */
 .VPDocOutlineItem.active > .outline-link,
 .VPDocOutlineItem .outline-link:hover {
@@ -76,3 +70,56 @@ body {
 .VPDocAsideOutline .outline-marker {
   background-color: #0c7484 !important;
 }
+
+
+/* Topic icon sidebar */
+:root { --vp-sidebar-width: 324px; --guide-accent: #076e65; }
+.dark { --guide-accent: #62dfcb; --vp-sidebar-bg-color: #191c21; }
+#VPSidebarNav { margin-inline: -10px; }
+#VPSidebarNav .group { width: 100%; border: 0; padding: 0; }
+#VPSidebarNav .level-0 { padding-bottom: 3px; }
+#VPSidebarNav .level-0 > .item { padding: 4px 6px; }
+#VPSidebarNav .level-0 > .items { padding-bottom: 10px; }
+#VPSidebarNav .indicator { display: none; }
+.guide-search, .guide-results a, #VPSidebarNav .link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  margin: 1px 0;
+  border-radius: 9px;
+  color: var(--vp-c-text-2);
+  min-width: 0;
+}
+.guide-search {
+  border: 1px solid var(--vp-c-divider);
+  margin: 12px 0 15px;
+  background: var(--vp-c-default-soft);
+}
+.guide-search input { width: 100%; min-width: 0; font-size: 14px; }
+.guide-search:focus-within { border-color: var(--guide-accent); }
+.guide-results ~ .group { display: none; }
+.guide-results p, .guide-results small { font-size: 12px; color: var(--vp-c-text-2); }
+.guide-results a { display: block; font-size: 14px; color: var(--vp-c-text-1); }
+.guide-results small { display: block; }
+#VPSidebarNav .link .text { padding: 0; line-height: 21px; overflow-wrap: anywhere; }
+#VPSidebarNav .link:hover, .guide-results a:hover { background: var(--vp-c-default-soft); }
+#VPSidebarNav .link:hover .text { color: var(--vp-c-text-1); }
+#VPSidebarNav .is-active > .item > .link {
+  color: var(--guide-accent);
+  background: rgba(15, 176, 151, .15);
+}
+#VPSidebarNav .is-active > .item > .link .text { color: var(--guide-accent); font-weight: 600; }
+#VPSidebarNav .is-active > .item > .link::after {
+  content: ''; margin-left: auto; flex: 0 0 6px; height: 6px; background: currentColor; border-radius: 50%;
+}
+#VPSidebarNav .item > .text { display: flex; align-items: center; gap: 11px; }
+#VPSidebarNav .item > .text::before, #VPSidebarNav .link::before {
+  content: '';
+  flex: 0 0 18px;
+  height: 18px;
+  background: currentColor;
+  -webkit-mask: var(--topic-icon, var(--section-icon, var(--icon-document))) center / contain no-repeat;
+  mask: var(--topic-icon, var(--section-icon, var(--icon-document))) center / contain no-repeat;
+}
+#VPSidebarNav .has-active > .item > .text::before { background: var(--guide-accent); }
