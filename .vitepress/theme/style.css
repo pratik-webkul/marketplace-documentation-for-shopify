@@ -199,10 +199,10 @@ body {
 }
 .menu-filter.filtering ~ .menu { display: none; }
 .VPNavBar .VPNavBarSearch { padding-left: 12px; }
-.VPNavBar .DocSearch-Button .DocSearch-Button-Keys,
-.VPNavBar .DocSearch-Button .DocSearch-Button-Placeholder { display: none; }
-.VPNavBar .DocSearch-Button { padding: 10px; }
-.VPNavBar .DocSearch-Button .DocSearch-Search-Icon { margin: 0; }
+.menu-filter.top + .VPNavBarSearch .DocSearch-Button .DocSearch-Button-Keys,
+.menu-filter.top + .VPNavBarSearch .DocSearch-Button .DocSearch-Button-Placeholder { display: none; }
+.menu-filter.top + .VPNavBarSearch .DocSearch-Button { padding: 10px; }
+.menu-filter.top + .VPNavBarSearch .DocSearch-Button .DocSearch-Search-Icon { margin: 0; }
 .VPNavBar .content-body { gap: 2px; }
 .VPNavBar .menu { margin-left: auto; }
 .VPNavBar .VPNavBarMenuLink { padding-inline: 9px; }

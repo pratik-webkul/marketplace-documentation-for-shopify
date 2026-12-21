@@ -40,7 +40,7 @@ onMounted(() => {
 <template>
   <Layout>
     <template #sidebar-nav-before><MenuSearch sidebar /></template>
-    <template #nav-bar-content-before><MenuSearch top /></template>
+    <template #nav-bar-content-before><MenuSearch v-if="page.relativePath === 'index.md'" top /></template>
     <template #nav-screen-content-before><MenuSearch /></template>
     <template #doc-before>
       <nav class="crumbs" aria-label="Breadcrumb">
