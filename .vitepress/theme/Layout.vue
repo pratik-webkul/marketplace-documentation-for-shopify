@@ -1,33 +1,16 @@
 <script setup>
 import DefaultTheme from 'vitepress/theme'
-import { computed, onMounted, ref, watch } from 'vue'
-import { useData, useRoute, withBase } from 'vitepress'
-
-const { theme } = useData()
-const route = useRoute()
-const query = ref('')
-watch(() => route.path, () => { query.value = '' })
-
-function guides(items, section = '') {
-  return items.flatMap(item => [
-    ...(item.link ? [{ ...item, section }] : []),
-    ...guides(item.items || [], item.text)
-  ])
-}
-
-function guideUrl(link) {
-  return withBase(link.endsWith('/') || link.endsWith('.html') ? link : link + '.html')
-}
-
-const results = computed(() => {
-  const term = query.value.trim().toLowerCase()
-  if (!term) return []
-  return guides(theme.value.sidebar['/zenith/'] || []).filter(item =>
-    (item.section + ' ' + item.text).toLowerCase().includes(term)
-  )
-})
+import { computed, onMounted } from 'vue'
+import { useData } from 'vitepress'
+import MenuSearch from './MenuSearch.vue'
+import ImageViewer from './ImageViewer.vue'
+import { useTopics } from './topics'
 
 const { Layout } = DefaultTheme
+const { page } = useData()
+const topics = useTopics()
+const current = computed(() => topics.value.flatMap(t => t.guides)
+  .find(g => g.href === '/' + page.value.relativePath.replace(/index\.md$/, '').replace(/\.md$/, '.html')))
 
 onMounted(() => {
   if (!document.getElementById('google-translate-script')) {
@@ -56,20 +39,20 @@ onMounted(() => {
 
 <template>
   <Layout>
-    <template #sidebar-nav-before>
-      <label class="guide-search">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
-        </svg>
-        <input v-model="query" type="search" placeholder="Search guides" aria-label="Search guides" @keydown.esc.stop="query = ''">
-      </label>
-      <div v-if="query.trim()" class="guide-results">
-        <p role="status">{{ results.length }} matching guides</p>
-        <a v-for="(item, i) in results" :key="i" :href="guideUrl(item.link)" @click="query = ''">
-          <small>{{ item.section }}</small>{{ item.text }}
-        </a>
-      </div>
+    <template #sidebar-nav-before><MenuSearch sidebar /></template>
+    <template #nav-bar-content-before><MenuSearch top /></template>
+    <template #nav-screen-content-before><MenuSearch /></template>
+    <template #doc-before>
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">All guides</a>
+        <template v-if="current">
+          <a :href="current.topicUrl">{{ current.parents[0] }}</a>
+          <span v-for="parent in current.parents.slice(1)" :key="parent">{{ parent }}</span>
+        </template>
+        <span aria-current="page">{{ current?.text || page.title }}</span>
+      </nav>
     </template>
+    <template #layout-bottom><ImageViewer /></template>
     <template #nav-bar-content-after>
       <div id="google_translate_element"></div>
     </template>

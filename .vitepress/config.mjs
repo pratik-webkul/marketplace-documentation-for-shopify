@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+const site = defineConfig({
   base : '/',
   scrollOffset: 160,
   srcExclude: ['AGENTS.md', '.agents/**'],
@@ -36,241 +36,16 @@ markdown: {
     md.renderer.rules.image = function (tokens, idx, options, env, self) {
 
       const token = tokens[idx]
-      const src = token.attrGet('src')
       // Keep the first screenshot eager for guides that open with an image.
       if (env.hasGuideImage) token.attrSet('loading', 'lazy')
       env.hasGuideImage = true
 
-      token.attrSet(
-        'style',
-        'cursor: zoom-in; max-width:100%;'
-      )
-
-      token.attrSet(
-        'onclick',
-        `
-        const existing = document.getElementById('wk-image-overlay');
-        if(existing) existing.remove();
-
-        const overlay = document.createElement('div');
-        overlay.id = 'wk-image-overlay';
-
-        overlay.style.cssText = \`
-          position:fixed;
-          inset:0;
-          background:rgba(0,0,0,0.88);
-          display:flex;
-          align-items:center;
-          justify-content:center;
-          z-index:99999;
-          padding:20px;
-          cursor:zoom-out;
-          overflow:hidden;
-          backdrop-filter: blur(3px);
-        \`;
-
-        // 🔹 CLOSE BUTTON
-        const closeBtn = document.createElement('div');
-        closeBtn.innerHTML = '&times;';
-
-        closeBtn.style.cssText = \`
-          position:absolute;
-          top:20px;
-          right:25px;
-          color:#fff;
-          font-size:42px;
-          font-weight:bold;
-          cursor:pointer;
-          z-index:100000;
-          line-height:1;
-          user-select:none;
-        \`;
-
-        closeBtn.onclick = () => {
-          overlay.remove();
-        };
-
-        const img = document.createElement('img');
-        img.src = "${src}";
-
-        img.style.cssText = \`
-          max-width:95%;
-          max-height:95%;
-          border-radius:12px;
-          transition:transform .15s ease;
-          cursor:zoom-in;
-          will-change:transform;
-          user-select:none;
-        \`;
-
-        let scale = 1;
-
-        // scroll zoom
-        overlay.onwheel = (e) => {
-          e.preventDefault();
-
-          scale += e.deltaY * -0.001;
-          scale = Math.min(Math.max(1, scale), 5);
-
-          img.style.transform = 'scale(' + scale + ')';
-        };
-
-        // double click zoom
-        img.ondblclick = () => {
-          scale = scale === 1 ? 2 : 1;
-          img.style.transform = 'scale(' + scale + ')';
-        };
-
-        overlay.appendChild(closeBtn);
-        overlay.appendChild(img);
-
-        document.body.appendChild(overlay);
-
-        // close overlay
-        overlay.onclick = (e) => {
-          if (e.target === overlay) {
-            overlay.remove();
-          }
-        };
-
-        // esc close
-        document.onkeydown = (e) => {
-          if (e.key === 'Escape') {
-            overlay.remove();
-          }
-        };
-      `
-      )
-
+      if (tokens[idx - 1]?.type !== 'link_open') {
+        token.attrSet('tabindex', '0')
+        token.attrSet('role', 'button')
+        token.attrSet('aria-label', 'Zoom image: ' + (token.content || 'Screenshot'))
+      }
       return defaultImage(tokens, idx, options, env, self)
-    }
-
-    // 🔹 CLICKABLE IMAGE SUPPORT [![img](url)](url)
-    const defaultLink =
-      md.renderer.rules.link_open ||
-      function (tokens, idx, options, env, self) {
-        return self.renderToken(tokens, idx, options)
-      }
-
-    md.renderer.rules.link_open = function (tokens, idx, options, env, self) {
-
-      const token = tokens[idx]
-      const nextToken = tokens[idx + 1]
-
-      if (nextToken && nextToken.type === 'image') {
-
-        const src = nextToken.attrGet('src')
-
-        token.attrSet('href', 'javascript:void(0)')
-
-        token.attrSet(
-          'onclick',
-          `
-          event.preventDefault();
-
-          const existing = document.getElementById('wk-image-overlay');
-          if(existing) existing.remove();
-
-          const overlay = document.createElement('div');
-          overlay.id = 'wk-image-overlay';
-
-          overlay.style.cssText = \`
-            position:fixed;
-            inset:0;
-            background:rgba(0,0,0,0.88);
-            display:flex;
-            align-items:center;
-            justify-content:center;
-            z-index:99999;
-            padding:20px;
-            cursor:zoom-out;
-            overflow:hidden;
-            backdrop-filter: blur(3px);
-          \`;
-
-          // 🔹 CLOSE BUTTON
-          const closeBtn = document.createElement('div');
-          closeBtn.innerHTML = '&times;';
-
-          closeBtn.style.cssText = \`
-            position:absolute;
-              top:20px;
-              right:25px;
-              background:#0c7484;
-              color:#fff;
-              width:50px;
-              height:50px;
-              border-radius:50%;
-              display:flex;
-              align-items:center;
-              justify-content:center;
-              font-size:32px;
-              font-weight:bold;
-              cursor:pointer;
-              z-index:100000;
-              line-height:1;
-              user-select:none;
-              box-shadow:0 4px 12px rgba(0,0,0,0.35);     
-          \`;
-
-          closeBtn.onclick = () => {
-            overlay.remove();
-          };
-
-          const img = document.createElement('img');
-          img.src = "${src}";
-
-          img.style.cssText = \`
-            max-width:95%;
-            max-height:95%;
-            border-radius:12px;
-            transition:transform .15s ease;
-            cursor:zoom-in;
-            will-change:transform;
-            user-select:none;
-          \`;
-
-          let scale = 1;
-
-          // scroll zoom
-          overlay.onwheel = (e) => {
-            e.preventDefault();
-
-            scale += e.deltaY * -0.001;
-            scale = Math.min(Math.max(1, scale), 5);
-
-            img.style.transform = 'scale(' + scale + ')';
-          };
-
-          // double click zoom
-          img.ondblclick = () => {
-            scale = scale === 1 ? 2 : 1;
-            img.style.transform = 'scale(' + scale + ')';
-          };
-
-          overlay.appendChild(closeBtn);
-          overlay.appendChild(img);
-
-          document.body.appendChild(overlay);
-
-          // close overlay
-          overlay.onclick = (e) => {
-            if (e.target === overlay) {
-              overlay.remove();
-            }
-          };
-
-          // esc close
-          document.onkeydown = (e) => {
-            if (e.key === 'Escape') {
-              overlay.remove();
-            }
-          };
-        `
-        )
-      }
-
-      return defaultLink(tokens, idx, options, env, self)
     }
   }
 },
@@ -316,9 +91,9 @@ markdown: {
             { text: 'Overview', link: '/zenith/introduction/' },
             { text: 'Find login & signup URLs', link: '/zenith/introduction/seller-urls' },
             { text: 'White-label seller & API URLs', link: '/zenith/introduction/custom-domains' },
+            { text: 'Set up reCAPTCHA', link: '/zenith/introduction/recaptcha' },
             { text: 'Seller pages & storefront links', link: '/zenith/introduction/storefront-links' },
             { text: 'Design login & signup pages', link: '/zenith/introduction/seller-design' },
-            { text: 'Set up reCAPTCHA', link: '/zenith/introduction/recaptcha' },
             { text: 'Pause your plan', link: '/zenith/introduction/pause-plan' },
           ]
         },
@@ -407,7 +182,7 @@ markdown: {
           ]
         },
         {
-          text: 'Payment flow',
+          text: 'Payment Flow',
           collapsible: true,
           collapsed: true,
           items: [
@@ -415,7 +190,7 @@ markdown: {
             { text: 'Stripe', link: '/zenith/payment/stripe' },
             { text: 'Stripe Transfer', link: '/zenith/payment/stripe-transfer' },
             { text: 'Stripe configuration', link: '/zenith/payment/stripe-configuration' },
-            { text: 'Paypal', link: '/zenith/payment/paypal' },
+            { text: 'PayPal', link: '/zenith/payment/paypal' },
             { text: 'Razorpay-X', link: '/zenith/payment/razorpayx' },
             { text: 'Mollie Connect', link: '/zenith/payment/mollie-connect' },
             { text: 'Network payout', link: '/zenith/payment/network-payout' },
@@ -814,3 +589,21 @@ markdown: {
     }
   }
 })
+
+// Keep bookmarked legacy pages reachable without advertising disabled sections.
+function sources(items) {
+  return items.flatMap(({ link, items = [] }) => [
+    ...(link ? [link.slice(1).replace(/\/$/, '/index') + '.md'] : []),
+    ...sources(items)
+  ])
+}
+const active = new Set(sources(site.themeConfig.sidebar['/zenith/']))
+site.themeConfig.search.options = {
+  _render(src, env, md) {
+    if (!active.has(env.relativePath)) return ''
+    const html = md.render(src, env)
+    return env.frontmatter?.search === false ? '' : html
+  }
+}
+
+export default site

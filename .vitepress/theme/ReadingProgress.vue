@@ -72,6 +72,6 @@ onUnmounted(() => {
   width: 15px;
   height: 5px;
   border-radius: 4px;
-  background: linear-gradient(to right, var(--guide-selected-color) var(--fill), color-mix(in srgb, var(--guide-selected-color) 18%, var(--vp-c-bg)) var(--fill));
+  background: linear-gradient(to right, var(--guide-selected-color) var(--fill), var(--brand-tint) var(--fill));
 }
 </style>
