@@ -1,0 +1,144 @@
+.help {
+  --line: var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.help .hero {
+  text-align: center;
+  padding: clamp(42px, 5vw, 78px) 18px;
+  background: radial-gradient(ellipse at 50% 110%, var(--vp-c-bg), transparent 72%),
+    linear-gradient(115deg, var(--brand-tint), var(--vp-c-bg-alt) 52%, var(--brand-tint));
+  border-bottom: 1px solid var(--line);
+}
+.help .eyebrow { font-size: 13px; font-weight: 650; letter-spacing: .04em; color: var(--vp-c-brand-1); }
+.help h1, .help h2, .tile strong { color: var(--vp-c-text-1); font-weight: 680; line-height: 1.16; text-wrap: balance; }
+.help h1 { margin: 12px auto 16px; font-size: clamp(36px, 5vw, 60px); letter-spacing: -.05em; }
+.help h1 span { display: inline-block; }
+.help h1 span, .quick a, .back, .tile small { color: var(--vp-c-brand-1); }
+.help .hero p { font-size: clamp(15px, 1.4vw, 18px); }
+.global-search {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: min(650px, 100%);
+  margin: 30px auto 18px;
+  padding: 17px 20px;
+  background: var(--vp-c-bg);
+  border-radius: 16px;
+  font-size: 16px;
+  box-shadow: 0 8px 26px #1F45FC14, 0 2px 4px #1F45FC0b;
+  border: 1px solid #1f45fc40;
+}
+.global-search:hover { border-color: var(--vp-c-brand-1); }
+.global-search kbd { margin-left: auto; font-size: 13px; }
+.global-search kbd, .quick a { background: var(--vp-c-bg-alt); padding: 3px 10px; border-radius: 8px; border: 1px solid var(--line); }
+.quick { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; font-size: 13px; }
+.quick a { border-radius: 20px; background: var(--vp-c-bg); font-weight: 550; }
+.directory, .roles {
+  max-width: 1240px;
+  margin: auto;
+  padding: 48px 32px;
+  display: grid;
+  grid-template-columns: 254px minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 50px);
+}
+.categories {
+  position: sticky;
+  top: calc(var(--vp-nav-height) + 20px);
+  align-self: start;
+  padding: 14px;
+  max-height: calc(100vh - var(--vp-nav-height) - 40px);
+  max-height: calc(100dvh - var(--vp-nav-height) - 40px);
+  overflow: auto;
+  scrollbar-width: thin;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.categories .guide-search { margin: 0 0 12px; }
+.categories button {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  align-items: center;
+  padding: 11px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 10px;
+}
+.glyph {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+}
+.glyph::before { content: ''; width: 100%; height: 100%; background: currentColor; -webkit-mask: var(--symbol) center / contain no-repeat; mask: var(--symbol) center / contain no-repeat; }
+.categories button:hover, .quick a:hover, .articles a:hover { background: var(--vp-c-bg-alt); color: var(--vp-c-brand-1); }
+.categories [aria-pressed=true] { background: var(--brand-tint); color: var(--vp-c-brand-1); font-weight: 650; }
+.help h2 { font-size: 28px; margin: 0 0 22px; letter-spacing: -.035em; scroll-margin-top: 132px; }
+.back { margin-bottom: 12px; font-weight: 600; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.tile, .articles a {
+  display: flex;
+  gap: 16px;
+  text-align: left;
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--vp-c-bg);
+  font-size: 14px;
+  transition: border-color .18s, box-shadow .18s;
+}
+.tile:hover, .articles a:hover { border-color: var(--vp-c-brand-2); box-shadow: 0 6px 18px #1F45FC12; }
+.tile .glyph {
+  width: 46px;
+  height: 46px;
+  padding: 11px;
+  border-radius: 13px;
+  color: var(--tone, #1F45FC);
+  background: var(--pastel, #eaf0ff);
+  background: color-mix(in srgb, currentColor 12%, white);
+}
+.tile:nth-child(6n+2) { --tone: #14769b; --pastel: #e1f5ff; }
+.tile:nth-child(6n+3) { --tone: #7946bc; --pastel: #f1eaff; }
+.tile:nth-child(6n+4) { --tone: #bd5b17; --pastel: #ffefdb; }
+.tile:nth-child(6n+5) { --tone: #b33c6d; --pastel: #ffe9f3; }
+.tile:nth-child(6n) { --tone: #12779b; --pastel: #def4fd; }
+.tile .copy { display: flex; flex-direction: column; gap: 8px; }
+.tile strong { font-size: 18px; letter-spacing: -.02em; }
+.tile small { margin-top: auto; padding-top: 6px; font-size: 13px; font-weight: 600; }
+.tile .arrow { margin-left: auto; font-size: 20px; line-height: 1; }
+.tile:hover :is(strong,.arrow) { color: var(--vp-c-brand-1); }
+.articles a { justify-content: space-between; margin-bottom: 10px; font-size: 16px; padding: 15px 20px; font-weight: 550; color: var(--vp-c-text-1); }
+.articles small { display: block; color: var(--vp-c-text-2); }
+.roles { background: var(--vp-c-bg-alt); border-radius: 18px; margin-bottom: 60px; }
+.roles svg { max-width: 260px; margin-top: 36px; width: 100%; }
+.roles .switch { display: inline-flex; padding: 4px; background: var(--vp-c-bg); border: 1px solid var(--line); border-radius: 14px; }
+.roles button { padding: 10px 20px; border-radius: 10px; font-weight: 600; }
+.roles [aria-pressed=true] { background: #1F45FC; color: white; }
+.help select { display: none; }
+@media (max-width: 1100px) {
+  .tile { padding: 18px; gap: 12px; }
+  .directory, .roles { padding-inline: 20px; grid-template-columns: 224px minmax(0, 1fr); }
+}
+@media (max-width: 959px) {
+  .directory, .roles { display: block; padding: 30px 18px; }
+  .categories { display: none; }
+  .help select { display: block; appearance: auto; width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--vp-c-bg); margin-bottom: 20px; }
+  .roles > div:first-child { text-align: center; margin-bottom: 20px; }
+  .roles svg { display: block; margin: 18px auto; max-width: 180px; }
+}
+@media (max-width: 680px) {
+  .cards { grid-template-columns: 1fr; gap: 12px; }
+  .help h2 { font-size: 24px; }
+  .global-search { padding: 16px; }
+  .global-search kbd { display: none; }
+  .quick { font-size: 12px; gap: 6px; }
+  .quick a { padding: 5px 8px; }
+}
+@media (max-width: 380px) {
+  .quick { font-size: 0; gap: 4px; }
+  .quick a { font-size: 12px; padding-inline: 6px; }
+}

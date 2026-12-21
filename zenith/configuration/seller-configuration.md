@@ -462,6 +462,57 @@ After syncing, the admin can view seller data by navigating to:
 **Shopify dashboard>>Content>>Metaobject>>Seller**
 
 [![Seller data](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)
+
+
+ Seller Mail Templates and Mail Logs
+----------------------
+The Multi-Vendor Marketplace app allows sellers to manage their email notification preferences and view their email logs directly from the seller panel.
+
+### Enable Seller Email Configuration
+
+To provide sellers with access to these features, navigate to **Admin Panel > Configuration > Seller Configuration** and enable **"Allow sellers to configure notifications for seller"**. Click **Save** to apply the changes.
+
+Once enabled, sellers will be able to access the **Mail Templates** and **Mail Log** submenus. If this configuration is disabled, both submenus will remain hidden from the seller panel.
+
+![Seller Email Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerconfig.webp)
+
+### Seller-Side Mail Templates
+
+Sellers can view only those mail types that are enabled by the admin. Any mail type disabled from the admin panel will not appear in the seller's Mail Templates listing.
+
+Additionally, sellers can independently enable or disable individual mail types. If a seller disables a particular mail type, the corresponding email notifications will no longer be sent to that seller.
+
+![Seller Mail Templates](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellertemplate.webp)
+
+### Seller-Side Mail Log
+
+The Mail Log provides sellers with a clear record of email notifications sent specifically to them. Sellers can view only their own email logs, ensuring that emails sent to other sellers, admins, or customers remain inaccessible to them.
+
+![Seller Mail Logs](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellermaillogs.webp)
+
+Seller Staff Email Notification Settings
+------------------------
+The Multi-Vendor Marketplace app also allows sellers to provide their staff members with access to Mail Templates and Mail Logs based on the permissions assigned to them.
+
+### Manage Staff Permissions
+
+While adding a new staff member, the seller can enable the relevant permission checkbox to grant access to Mail Templates and Mail Logs. These features will be visible to staff members only when the seller has granted the required permissions.
+
+![Staff Permissions](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/staffpermission.webp)
+
+### Access to Mail Templates
+
+Seller staff members can view only the mail templates assigned to their respective seller. The seller can control which mail templates are accessible to their staff by managing the permissions during staff creation.
+
+![Seller Staff Mail Templates](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerastaffmailtemplate.webp)
+
+### Access to Mail Logs
+
+Similarly, seller staff members can access only those email logs that belong to their respective seller. They can view emails sent to that particular seller but cannot access the mail logs of other sellers, administrators, or customers.
+
+This permission-based approach ensures controlled access to email settings while maintaining data privacy between sellers and their staff members.
+
+
 ### SCHEDULE DEMO
 
 [Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)

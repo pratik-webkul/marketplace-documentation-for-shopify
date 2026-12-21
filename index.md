@@ -1,10 +1,12 @@
+---
+layout: page
+title: Marketplace Help Center
+description: Browse Webkul Multivendor Marketplace for Shopify guides for admins and sellers, from setup to payouts.
+author: Chirag Tyagi
+---
+
 <script setup>
-import { useRouter } from 'vitepress'
-import { onMounted } from 'vue'
-
-const router = useRouter()
-
-onMounted(() => {
-  router.go('/zenith/introduction/')
-})
+import GuideHome from './.vitepress/theme/GuideHome.vue'
 </script>
+
+<GuideHome />
