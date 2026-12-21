@@ -42,38 +42,36 @@ body {
 }
 
 :root {
-  --vp-c-brand-1: #0c7484;
-  --vp-c-brand-2: #0c7484;
-  --vp-c-brand-3: #0c7484;
+  --vp-nav-logo-height: clamp(28px, 8vw, 32px);
+  --guide-selected-color: #1F45FC;
+  --vp-c-brand-1: var(--guide-selected-color);
+  --vp-c-brand-2: var(--guide-selected-color);
+  --vp-c-brand-3: var(--guide-selected-color);
 }
+
+:root:not(.dark) {
+  --vp-c-text-1: #000;
+  --vp-c-text-2: #000;
+  --vp-c-text-3: #000;
+}
+
 
 .VPNavBarMenuLink.active {
-  color: #0c7484 !important;
+  color: var(--guide-selected-color) !important;
 }
 
-/* Right side outline links */
-.VPDocOutlineItem.active > .outline-link,
-.VPDocOutlineItem .outline-link:hover {
-  color: #0c7484 !important;
+/* Right-side page index */
+.VPDocAsideOutline .outline-link:hover,
+.VPDocAsideOutline .outline-link.active {
+  color: var(--guide-selected-color);
 }
 
-/* Active outline left border */
-.VPDocOutlineItem.active {
-  border-left: 2px solid #0c7484 !important;
-}
-
-/* Optional: all outline links */
 .VPDocAsideOutline .outline-link {
   transition: 0.2s;
 }
 
-.VPDocAsideOutline .outline-marker {
-  background-color: #0c7484 !important;
-}
-
-
 /* Topic icon sidebar */
-:root { --vp-sidebar-width: 324px; --guide-accent: #076e65; }
+:root { --vp-sidebar-width: 324px; --guide-accent: var(--guide-selected-color); }
 .dark { --guide-accent: #62dfcb; --vp-sidebar-bg-color: #191c21; }
 #VPSidebarNav { margin-inline: -10px; }
 #VPSidebarNav .group { width: 100%; border: 0; padding: 0; }
@@ -103,23 +101,41 @@ body {
 .guide-results a { display: block; font-size: 14px; color: var(--vp-c-text-1); }
 .guide-results small { display: block; }
 #VPSidebarNav .link .text { padding: 0; line-height: 21px; overflow-wrap: anywhere; }
-#VPSidebarNav .link:hover, .guide-results a:hover { background: var(--vp-c-default-soft); }
+#VPSidebarNav .link:hover, .guide-results a:hover { background-color: var(--vp-c-default-soft); }
 #VPSidebarNav .link:hover .text { color: var(--vp-c-text-1); }
 #VPSidebarNav .is-active > .item > .link {
-  color: var(--guide-accent);
-  background: rgba(15, 176, 151, .15);
+  color: var(--guide-selected-color);
+  background-color: color-mix(in srgb, var(--guide-selected-color) 10%, transparent);
 }
-#VPSidebarNav .is-active > .item > .link .text { color: var(--guide-accent); font-weight: 600; }
+#VPSidebarNav .is-active > .item > .link .text { color: var(--guide-selected-color); font-weight: 600; }
 #VPSidebarNav .is-active > .item > .link::after {
   content: ''; margin-left: auto; flex: 0 0 6px; height: 6px; background: currentColor; border-radius: 50%;
 }
 #VPSidebarNav .item > .text { display: flex; align-items: center; gap: 11px; }
+#VPSidebarNav .item > .text, #VPSidebarNav .link {
+  background-image: radial-gradient(circle, color-mix(in srgb, var(--guide-selected-color) 16%, transparent) 13px, transparent 14px);
+  background-size: 28px 28px;
+  background-repeat: no-repeat;
+  background-position: 0 center;
+}
+#VPSidebarNav .link { background-position: 10px center; }
 #VPSidebarNav .item > .text::before, #VPSidebarNav .link::before {
   content: '';
-  flex: 0 0 18px;
-  height: 18px;
+  flex: 0 0 28px;
+  height: 28px;
   background: currentColor;
-  -webkit-mask: var(--topic-icon, var(--section-icon, var(--icon-document))) center / contain no-repeat;
-  mask: var(--topic-icon, var(--section-icon, var(--icon-document))) center / contain no-repeat;
+  -webkit-mask: var(--topic-icon, var(--section-icon, var(--icon-document))) center / 18px 18px no-repeat;
+  mask: var(--topic-icon, var(--section-icon, var(--icon-document))) center / 18px 18px no-repeat;
 }
-#VPSidebarNav .has-active > .item > .text::before { background: var(--guide-accent); }
+#VPSidebarNav .has-active > .item > .text::before { background: var(--guide-selected-color); }
+
+/* Only the first heading in the Markdown page, regardless of its level. */
+.vp-doc > div:first-child > :is(h1, h2, h3, h4, h5, h6):not(:is(h1, h2, h3, h4, h5, h6) ~ *) {
+  color: var(--guide-selected-color);
+}
+
+.vp-doc a[href],
+.vp-doc a[href]:hover,
+.vp-doc a[href] > code {
+  color: var(--guide-selected-color);
+}

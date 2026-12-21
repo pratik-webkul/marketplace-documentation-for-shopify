@@ -3,12 +3,28 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base : '/',
+  scrollOffset: 160,
   srcExclude: ['AGENTS.md', '.agents/**'],
   lang: 'en',
   title: 'Multivendor Marketplace For Shopify',
   description: 'This is the documentation regading webkul multivendor marketplace for shopify',
 markdown: {
   config(md) {
+    md.core.ruler.push('guide-reading-time', state => {
+      const heading = state.tokens.findIndex(t => t.type === 'heading_close' && t.level === 0)
+      if (heading < 0) return
+
+      const words = state.tokens.reduce((count, token) => {
+        if (token.type !== 'inline') return count
+        const text = token.children
+          .filter(t => t.type === 'text' || t.type === 'code_inline')
+          .map(t => t.content).join(' ')
+        return count + (text.match(/\S+/g)?.length || 0)
+      }, 0)
+      const progress = new state.Token('html_block', '', 0)
+      progress.content = `<ReadingProgress minutes="${Math.max(1, Math.ceil(words / 200))}" />\n`
+      state.tokens.splice(heading + 1, 0, progress)
+    })
 
     // 🔹 NORMAL IMAGE SUPPORT ![img](url)
     const defaultImage =
@@ -21,6 +37,9 @@ markdown: {
 
       const token = tokens[idx]
       const src = token.attrGet('src')
+      // Keep the first screenshot eager for guides that open with an image.
+      if (env.hasGuideImage) token.attrSet('loading', 'lazy')
+      env.hasGuideImage = true
 
       token.attrSet(
         'style',
