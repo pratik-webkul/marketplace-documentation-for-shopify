@@ -151,6 +151,7 @@ function search() {
         <div v-for="(guides, lane) in bubbleLanes" :key="lane" class="bubble-lane">
           <button type="button" v-for="([label, slug], index) in guides" :key="slug"
             @click="openBubble($event, slug)" @auxclick.middle="openBubble($event, slug)"
+            :class="{ 'single-word': !label.includes(' ') }"
             :style="{ '--index': index }">{{ label }}</button>
         </div>
       </div>

@@ -35,12 +35,12 @@
   left: 1.4%;
   top: 0;
   height: 100%;
-  --size: clamp(90px, 6vw, 96px);
+  --size: clamp(98px, 6.5vw, 106px);
   width: var(--size);
 }
 .bubble-lane:nth-child(2) { left: auto; right: 1.4%; --period: 46s; --offset: -4s; }
-.bubble-lane:nth-child(3) { left: 11%; --period: 53s; --offset: -5s; --size: clamp(104px, 7.5vw, 118px); }
-.bubble-lane:nth-child(4) { left: auto; right: 11%; --period: 49s; --offset: -1s; --size: clamp(104px, 7.5vw, 118px); }
+.bubble-lane:nth-child(3) { left: 11%; --period: 53s; --offset: -5s; --size: clamp(112px, 8vw, 122px); }
+.bubble-lane:nth-child(4) { left: auto; right: 11%; --period: 49s; --offset: -1s; --size: clamp(112px, 8vw, 122px); }
 .bubble-lane button {
   pointer-events: auto;
   --accent: 84, 136, 250;
@@ -53,7 +53,9 @@
   place-items: center;
   grid-template-columns: minmax(0, 1fr);
   padding: 8% 5%;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
   text-align: center;
   border-radius: 50%;
   font-size: clamp(12px, .85vw, 13px);
@@ -69,6 +71,10 @@
   --travel: calc(420px + var(--size));
   animation: bubble-rise var(--period) linear infinite;
   animation-delay: calc(var(--offset) - var(--period) * var(--index) / 6);
+}
+.bubble-lane button.single-word {
+  white-space: nowrap;
+  font-size: min(13px, calc(var(--size) * .115));
 }
 .bubble-lane button:nth-child(3n) { --accent: 9, 170, 154; }
 .bubble-lane button:nth-child(3n + 1) { --accent: 153, 98, 239; }
@@ -104,16 +110,16 @@
   .bubble-lane:nth-child(n + 3) { display: none; }
 }
 @media (max-width: 890px) {
-  .help .hero.with-bubbles { padding-top: 90px; }
-  .feature-bubbles { height: 84px; background: none; }
-  .bubble-lane { --size: 74px; --offset: -3s; }
+  .help .hero.with-bubbles { padding-top: 100px; }
+  .feature-bubbles { height: 96px; background: none; }
+  .bubble-lane { --size: 82px; --offset: -3s; }
   .bubble-lane button { font-size: 10px; padding: 4px 2px; animation-name: bubble-mobile; }
 }
 @keyframes bubble-mobile {
   0% { transform: translateY(0); }
-  3% { transform: translateY(-75px); }
-  14% { transform: translateY(-82px); }
-  16.66%, to { transform: translateY(-158px); }
+  3% { transform: translateY(-84px); }
+  14% { transform: translateY(-94px); }
+  16.66%, to { transform: translateY(-178px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .bubble-lane button { animation-play-state: paused; }
