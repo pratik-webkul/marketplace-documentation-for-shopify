@@ -3,6 +3,7 @@ import { computed, ref, onMounted, onUnmounted, nextTick } from 'vue'
 import { withBase } from 'vitepress'
 import { useTopics } from './topics'
 import Storefront from './Storefront.vue'
+import VideoGuides from './VideoGuides.vue'
 import './home.css'
 
 const topics = useTopics()
@@ -77,6 +78,7 @@ function search() {
         <a :href="path('seller/seller-guide')">Seller signup</a>
         <a :href="path('products/add-products')">Add products</a>
         <a :href="path('payment/seller-payment')">Payouts</a>
+        <a href="#video-guides">Video guides</a>
       </div>
     </header>
     <div class="directory">
@@ -98,10 +100,14 @@ function search() {
         </select>
         <button v-if="selected" class="back" @click="choose('')">← All topics</button>
         <h2 ref="heading" tabindex="-1">{{ selected?.title || 'Browse by topic' }}</h2>
-        <div v-if="selected" class="articles">
-          <a v-for="g in selected.guides" :key="g.href" :href="g.href">
-            <span><small v-if="g.parents.length > 1">{{ g.parents.slice(1).join(' › ') }}</small>{{ g.text }}</span>
-            <span aria-hidden="true">→</span>
+        <div v-if="selected" class="cards guide-cards">
+          <a v-for="g in selected.guides" :key="g.href" :href="g.href" class="tile">
+            <i class="glyph" :style="{ '--symbol': 'var(--icon-' + selected.icon + ')' }"></i>
+            <span class="copy">
+              <strong>{{ g.text }}</strong>
+              <small v-if="g.parents.length > 1">{{ g.parents.slice(1).join(' › ') }}</small>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
           </a>
         </div>
         <div v-else class="cards">
@@ -115,6 +121,7 @@ function search() {
         </div>
       </section>
     </div>
+    <VideoGuides />
     <section class="roles">
       <div>
         <h2>Guides by role</h2>
