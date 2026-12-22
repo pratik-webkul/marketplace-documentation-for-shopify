@@ -53,7 +53,7 @@ Nonprofit organizations or affiliates can register through the seller signup pag
 
 After completing the signup, they will have access to their dedicated panel, where they can track affiliate orders, monitor commissions, and manage payment details.
 
-[![Affiliate/Referral Seller](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/fouraffiliateslr.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/fouraffiliateslr.webp)
+[![Affiliate/Referral Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/fouraffiliateslr.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/fouraffiliateslr.webp)
 
 Profile
 -------
