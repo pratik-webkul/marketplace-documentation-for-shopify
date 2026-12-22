@@ -1,16 +1,71 @@
 <script setup>
 import { computed, ref, onMounted, onUnmounted, nextTick } from 'vue'
-import { withBase } from 'vitepress'
+import { useRouter, withBase } from 'vitepress'
 import { useTopics } from './topics'
 import Storefront from './Storefront.vue'
 import VideoGuides from './VideoGuides.vue'
 import './home.css'
 
 const topics = useTopics()
+const router = useRouter()
+const hero = ref()
+const heroVisible = ref(true)
+let heroObserver
+const bubbleLanes = [
+  [
+    ['Split cart', 'featured-app/marketplace-miscellaneous-add-ons/split-cart'],
+    ['Seller KYC', 'featured-app/seller-add-ons/seller-KYC'],
+    ['Daily deals', 'featured-app/marketplace-product-add-ons/daily-deals'],
+    ['Product feed', 'featured-app/marketplace-product-add-ons/product-feed'],
+    ['Store pickup', 'featured-app/shipping/store-pickup'],
+    ['Seller blog', 'featured-app/marketplace-other-add-ons/seller-blog']
+  ],
+  [
+    ['Shipping', 'marketplace-shipping/marketplace-shipping'],
+    ['Live commerce', 'featured-app/marketplace-product-add-ons/live-commerce'],
+    ['SMS alert', 'featured-app/marketplace-miscellaneous-add-ons/sms-alert'],
+    ['Size Chart', 'featured-app/marketplace-product-add-ons/size-chart'],
+    ['Seller staff', 'featured-app/marketplace-miscellaneous-add-ons/seller-staff'],
+    ['Commission', 'commission/overview']
+  ],
+  [
+    ['Order fulfillment', 'order/order-fulfillment'],
+    ['Custom options', 'featured-app/marketplace-product-add-ons/custom-options'],
+    ['Booking product', 'featured-app/marketplace-product-add-ons/booking-product'],
+    ['Product review', 'featured-app/marketplace-product-add-ons/product-review'],
+    ['Seller payment', 'payment/seller-payment'],
+    ['Stock management', 'featured-app/marketplace-product-add-ons/stock-management']
+  ],
+  [
+    ['Email marketing', 'featured-app/seller-add-ons/email-marketing'],
+    ['Make an offer', 'featured-app/marketplace-product-add-ons/make-an-offer'],
+    ['Product expiry', 'featured-app/marketplace-product-add-ons/product-expiry'],
+    ['Seller membership', 'featured-app/seller-add-ons/seller-membership'],
+    ['Multivendor API', 'featured-app/marketplace-miscellaneous-add-ons/multivendor-api'],
+    ['Crowdfunding', 'featured-app/marketplace-product-add-ons/crowdfunding']
+  ]
+]
 const selection = ref('')
 const filter = ref('')
 const heading = ref()
 const selected = computed(() => topics.value.find(t => t.title === selection.value))
+const category = ref('')
+const isFeatured = computed(() => selected.value?.title === 'Featured app')
+const categories = computed(() => {
+  const groups = new Map()
+  if (!isFeatured.value) return groups
+  for (const guide of selected.value.guides) {
+    const group = guide.parents[1]
+    if (!group) continue
+    const label = group.replace(/^Marketplace /, '').replace(/ add-ons$/i, '').replace(/^./, c => c.toUpperCase())
+    if (!groups.has(label)) groups.set(label, [])
+    groups.get(label).push(guide)
+  }
+  const payments = topics.value.find(topic => topic.title === 'Payment Flow')
+  if (payments?.guides.length) groups.set('Payments', payments.guides)
+  return groups
+})
+const guides = computed(() => categories.value.get(category.value) ?? selected.value?.guides)
 const visible = computed(() => topics.value.filter(t => t.title.toLowerCase().includes(filter.value.trim().toLowerCase())))
 const role = ref('Admin')
 const shortcut = ref('Ctrl')
@@ -35,22 +90,48 @@ const roles = {
 }
 
 function readTopic() {
-  selection.value = new URLSearchParams(location.search).get('topic') || ''
+  const params = new URLSearchParams(location.search)
+  selection.value = params.get('topic') || ''
+  const name = params.get('category')
+  category.value = categories.value.has(name) ? name : ''
+}
+function chooseCategory(name) {
+  category.value = name
+  const url = new URL(location.href)
+  if (name) url.searchParams.set('category', name)
+  else url.searchParams.delete('category')
+  history.pushState(history.state, '', url)
 }
 onMounted(() => {
   readTopic()
+  if ('IntersectionObserver' in window) {
+    heroObserver = new IntersectionObserver(([entry]) => {
+      heroVisible.value = entry.isIntersecting
+    })
+    heroObserver.observe(hero.value)
+  }
   window.addEventListener('popstate', readTopic)
   if (/Mac|iPhone|iPad/.test(navigator.platform)) shortcut.value = '⌘'
   try {
     if (sessionStorage.getItem('guide-role') === 'Seller') role.value = 'Seller'
   } catch { /* Storage may be disabled. */ }
 })
-onUnmounted(() => window.removeEventListener('popstate', readTopic))
+onUnmounted(() => {
+  heroObserver?.disconnect()
+  window.removeEventListener('popstate', readTopic)
+})
+// Use buttons so VitePress doesn't prefetch every guide as its bubble floats into view.
+function openBubble(event, slug) {
+  const url = path(slug)
+  if (event.ctrlKey || event.metaKey || event.button === 1) window.open(url, '_blank', 'noopener')
+  else router.go(url)
+}
 function chooseRole(name) {
   role.value = name
   try { sessionStorage.setItem('guide-role', name) } catch { /* Keep in memory. */ }
 }
 async function choose(title) {
+  category.value = ''
   selection.value = title
   filter.value = ''
   history.pushState(history.state, '', selected.value?.url || withBase('/'))
@@ -65,7 +146,14 @@ function search() {
 
 <template>
   <main class="help">
-    <header class="hero">
+    <header ref="hero" class="hero" :class="{ 'with-bubbles': !selected }">
+      <div v-if="!selected" class="feature-bubbles" :class="{ paused: !heroVisible }">
+        <div v-for="(guides, lane) in bubbleLanes" :key="lane" class="bubble-lane">
+          <button type="button" v-for="([label, slug], index) in guides" :key="slug"
+            @click="openBubble($event, slug)" @auxclick.middle="openBubble($event, slug)"
+            :style="{ '--index': index }">{{ label }}</button>
+        </div>
+      </div>
       <div class="eyebrow">Multivendor Marketplace for Shopify</div>
       <h1>Marketplace <span>Help Center</span></h1>
       <p>Find step-by-step guides to set up, sell on and manage your marketplace.</p>
@@ -99,9 +187,16 @@ function search() {
           <option v-for="t in topics" :key="t.title">{{ t.title }}</option>
         </select>
         <button v-if="selected" class="back" @click="choose('')">← All topics</button>
-        <h2 ref="heading" tabindex="-1">{{ selected?.title || 'Browse by topic' }}</h2>
+        <div class="topic-heading">
+          <h2 ref="heading" tabindex="-1">{{ selected?.title || 'Browse by topic' }}</h2>
+          <select v-if="isFeatured" class="app-category" aria-label="Filter featured apps by category"
+            :value="category" @change="chooseCategory($event.target.value)">
+            <option value="">All categories</option>
+            <option v-for="name in categories.keys()" :key="name">{{ name }}</option>
+          </select>
+        </div>
         <div v-if="selected" class="cards guide-cards">
-          <a v-for="g in selected.guides" :key="g.href" :href="g.href" class="tile">
+          <a v-for="g in guides" :key="g.href" :href="g.href" class="tile">
             <i class="glyph" :style="{ '--symbol': 'var(--icon-' + selected.icon + ')' }"></i>
             <span class="copy">
               <strong>{{ g.text }}</strong>
