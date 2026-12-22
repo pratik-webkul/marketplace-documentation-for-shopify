@@ -1,6 +1,6 @@
 ---
 name: marketplace-docs
-description: Create, rewrite or verify Webkul Multivendor Marketplace for Shopify guides and their VitePress sidebar entries in this repository. Use for merchant onboarding, seller workflows, feature documentation and documentation conventions.
+description: Create, rewrite or verify Webkul Multivendor Marketplace for Shopify guides and their VitePress sidebar entries in this repository. Use for merchant onboarding, seller workflows, featured apps, Help Center UI, search, clickable feature bubbles and video guides.
 ---
 
 # Marketplace Docs
@@ -14,6 +14,32 @@ Read the requested pages, related guides under `zenith/`, and relevant sidebar e
 - Reuse verified instructions and relevant existing screenshots with descriptive alt text. Check exact UI labels, prerequisites, restrictions and effects against the source. Flag missing or conflicting details. Never guess menu paths, fees, DNS records or product behavior.
 - Explain the outcome, give actionable steps and show how to check the result. Include troubleshooting or worked examples where helpful. Link to deeper guides with relative Markdown paths.
 - For new navigable guides, add a short task label to the appropriate sidebar group. Design A uses topic icons, sidebar search and an active highlight. Keep labels free of numbering. Add new section icons in .vitepress/theme/topics.css and check nested links in search.
+
+## Keep the Help Center in sync
+
+Apply these steps in the same task as the content change, without waiting for a separate UI request. Review added, renamed, moved and removed guides, featured apps and supplied videos. Keep unrelated homepage content intact. Paths below are relative to `.vitepress/theme/` unless stated otherwise.
+
+### Guides, navigation and search
+
+- Register each new navigable guide once in the correct group in `.vitepress/config.mjs`. `topics.js` derives cards, counts, breadcrumbs and nested menu results from that sidebar. For a new top-level topic, add its icon and short description to `details` and define any new icon in `topics.css`. Verify the card, sidebar selection, nested search result and destination. Check the curated Popular and Admin/Seller shortcuts in `GuideHome.vue` when their targets change.
+- Put each new featured app in the appropriate subgroup of **Featured app**. Its first subgroup supplies the category in `GuideHome.vue`. Keep the overview in All categories. Payments uses **Payment Flow**. Avoid duplicating payment guides or creating a second Payments filter. For a new group, verify its display label is distinct after normalization. Test All categories, selection, the filtered guide link, URL reload and browser Back.
+- Keep one visible search control in the top bar. On the homepage, retain Search menu and hide the adjacent duplicate search button only where the menu input is visible. Preserve the VitePress search trigger for Search all guides, Ctrl/Cmd+K, mobile and guide pages. Keep the sidebar and category filters functional. Preserve the subtle rounded Book a Demo highlight in light and dark themes. If its destination changes, update the matching selector in `style.css`.
+
+### Clickable feature bubbles
+
+- For every new featured app with a published local guide, add one matching bubble to `bubbleLanes` in `GuideHome.vue`. This list is maintained separately from the sidebar. Check for an existing destination before adding. Rename or repoint its entry when the guide changes. Use a short, recognizable text label and the exact case-sensitive path relative to `zenith/`, without a leading slash or Markdown extension. For example, `['Store pickup', 'featured-app/shipping/store-pickup']`. Skip overview pages and duplicate aliases. Ordinary guides belong in the topic directory.
+- Keep text-only Liquid Glass bubbles within the homepage Help Center hero. Keep the directory, selected topics and article pages free of bubbles. Use the existing button and router handler so drifting bubbles do not prefetch all guide bundles. Preserve keyboard activation, hover and focus pause, reduced motion and offscreen pause.
+- Choose a lane with room for the label. The first two lanes also appear on small screens. Check the animation delay divisor and desktop/mobile keyframes in `home.css` before increasing a lane's length. The original timing assumes six entries per lane. For a longer lane, derive timing from its actual count and keep the interval between bubbles and the visible part of each cycle consistent. Check a full rotation for collisions and unreachable entries. Preserve existing apps.
+- Keep single words on one line and wrap multi-word labels only at spaces. Fit the complete text inside the circle with padding. Adjust size or wording without clipping or truncating. Check long labels such as Commission and Crowdfunding at desktop and mobile widths and increased zoom. Click through to the intended guide.
+
+### Video guides
+
+- When a new marketplace tutorial is supplied or verified during a guide update, include it in the Video guides carousel in `VideoGuides.vue`. Extract the YouTube ID from the verified watch, share or embed URL. Check for the same ID and topic first. Add a single `[id, title, description]` entry in a relevant position, using a short action title and a one-sentence outcome. Update a superseded tutorial in place when confirmed. Never invent a video ID or assume a new guide has a video.
+- Link the tutorial from the relevant guide where useful, before its final demo block. Keep the thumbnail and privacy-enhanced embed derived from the ID. Retain lazy loading, one active player, navigation controls, rotation pause and the Watch on YouTube fallback. Test the new slide, previous/next wraparound, indicator, count, external link and mobile layout. Report any unverified playback.
+
+### Check the change before handoff
+
+Run the guide checks below and `git diff --check`. Verify the affected local routes in the production build. For UI changes, test desktop and mobile navigation, keyboard access and the changed controls. Check for broken requests and browser errors. When changing animation, media or loading behavior, compare initial requests and compressed page assets with the previous build. Avoid new eager embeds, large assets or background downloads. Report which guide, category, bubble or video was added and any remaining verification gaps.
 
 ## Avoid duplicate navigation
 

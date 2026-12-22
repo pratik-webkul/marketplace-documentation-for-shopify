@@ -1,4 +1,4 @@
 interface:
   display_name: "Marketplace Docs"
-  short_description: "Write and verify Webkul Shopify marketplace guides"
-  default_prompt: "Use $marketplace-docs to create or improve a Shopify marketplace guide using existing documentation."
+  short_description: "Maintain Shopify marketplace guides and Help Center UI"
+  default_prompt: "Use $marketplace-docs to create or improve a Shopify marketplace guide and keep sidebar navigation, filters, feature bubbles and video guides in sync."
