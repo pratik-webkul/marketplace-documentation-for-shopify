@@ -13,7 +13,7 @@ Read the requested pages, related guides under `zenith/`, and relevant sidebar e
 - Use generic store examples such as `demo-store` or `your-store` in prose, links, code and visuals. Never publish personal or merchant store URLs without explicit permission. Inspect screenshots before adding them to public assets. If they expose real store addresses, use a sanitized example instead.
 - Reuse verified instructions and relevant existing screenshots with descriptive alt text. Check exact UI labels, prerequisites, restrictions and effects against the source. Flag missing or conflicting details. Never guess menu paths, fees, DNS records or product behavior.
 - Explain the outcome, give actionable steps and show how to check the result. Include troubleshooting or worked examples where helpful. Link to deeper guides with relative Markdown paths.
-- For new navigable guides, add a short task label to the appropriate sidebar group. Design A uses topic icons, sidebar search and an active highlight. Keep labels free of numbering. Add new section icons in .vitepress/theme/topics.css and check nested links in search.
+- For new or renamed sidebar entries, follow Getting Started. Use a short label that tells readers what they can do or learn. Keep recognizable feature names and distinguish related guides by purpose, such as “Split payments with Stripe Connect” and “Automate payouts with Stripe Transfer”. Design A uses topic icons, sidebar search and an active highlight. Keep labels free of numbering. Add new section icons in .vitepress/theme/topics.css and check nested links in search.
 
 ## Keep the Help Center in sync
 
