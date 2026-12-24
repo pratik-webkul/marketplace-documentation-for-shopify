@@ -121,7 +121,7 @@ Refer to the images below:
 
 [![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/payment5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/payment5.webp)
 
-[![enalbe cashable](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/paypal6.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/paypal6.webp)
+[![enalbe cashable](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/paypal6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/paypal6.webp)
 
 Here, the Admin needs to enter the days after which the payment will be done to his sellers for the order (order refund days)
 

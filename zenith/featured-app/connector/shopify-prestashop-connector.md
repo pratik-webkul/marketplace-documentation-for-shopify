@@ -293,7 +293,7 @@ Seller will map all the Product’s Tags of admin’s Shopify store with the tag
 
 Clicking on the Map Tags button, Seller will enter the product tag created by admin and the tags of his/her PrestaShop to map them with each other. This will be a One to Many Mapping.
 
-[![PrestaShop 44](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)
+[![PrestaShop 44](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)
 
 **\-Type Mapping**  
 Seller will map the product type of admin’s Shopify store with product type of his own PrestaShop store. This will be a One to One Mapping.

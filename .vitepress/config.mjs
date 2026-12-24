@@ -106,20 +106,20 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: '2-Step Auth configuration', link: '/zenith/configuration/2-step-auth-configuration' },
-            { text: 'Analytics', link: '/zenith/configuration/analytics' },
-            { text: 'Configuration updates', link: '/zenith/configuration/configuration-updates' },
-            { text: 'Custom fields', link: '/zenith/configuration/custom-fields' },
-            { text: 'Discount configuration', link: '/zenith/configuration/discount-configuration' },
-            { text: 'General configuration', link: '/zenith/configuration/general-configration' },
-            { text: 'Invoice configuration', link: '/zenith/configuration/invoice-configuration' },
-            { text: 'Label translations', link: '/zenith/configuration/label-translations' },
-            { text: 'Minimum purchase amount', link: '/zenith/configuration/minimum-purchase-amount' },
-            { text: 'Minimum purchase quantity', link: '/zenith/configuration/minimum-purchase-quantity' },
-            { text: 'Product configuration', link: '/zenith/configuration/product-configration' },
-            { text: 'Seller configuration', link: '/zenith/configuration/seller-configuration' },
-            { text: 'Shipping Calculator', link: '/zenith/configuration/shipping-calculator' },
-            { text: 'Shopify custom apps', link: '/zenith/configuration/shopify-custom-apps' },
+            { text: 'Set up two-step authentication', link: '/zenith/configuration/2-step-auth-configuration' },
+            { text: 'View marketplace analytics', link: '/zenith/configuration/analytics' },
+            { text: 'See what’s new in marketplace settings', link: '/zenith/configuration/configuration-updates' },
+            { text: 'Add custom fields for sellers, products & orders', link: '/zenith/configuration/custom-fields' },
+            { text: 'Let sellers create discounts', link: '/zenith/configuration/discount-configuration' },
+            { text: 'Set business email, currency & units', link: '/zenith/configuration/general-configration' },
+            { text: 'Set up order invoices', link: '/zenith/configuration/invoice-configuration' },
+            { text: 'Translate marketplace labels', link: '/zenith/configuration/label-translations' },
+            { text: 'Set a minimum order amount', link: '/zenith/configuration/minimum-purchase-amount' },
+            { text: 'Set a minimum purchase quantity', link: '/zenith/configuration/minimum-purchase-quantity' },
+            { text: 'Manage product approvals & permissions', link: '/zenith/configuration/product-configration' },
+            { text: 'Manage seller approvals & permissions', link: '/zenith/configuration/seller-configuration' },
+            { text: 'Set up the shipping calculator', link: '/zenith/configuration/shipping-calculator' },
+            { text: 'Connect Shopify custom apps', link: '/zenith/configuration/shopify-custom-apps' },
             // Add more configuration if needed 
           ]
         },
@@ -128,14 +128,14 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: 'Seller guide', link: '/zenith/seller/seller-guide' },
-            { text: 'Seller profile page settings', link: '/zenith/seller/seller-profile-page-settings' },
-            { text: 'Seller notification', link: '/zenith/seller/seller-notification' },
-            { text: 'Seller currencies', link: '/zenith/seller/seller-currencies' },
-            { text: 'Seller policy', link: '/zenith/seller/advanced-seller-policy' },
-            { text: 'Seller navigation', link: '/zenith/seller/seller-navigation' },
-            { text: 'Seller terms and conditions', link: '/zenith/seller/seller-terms-and-conditions' },
-            { text: 'Seller URL customisation', link: '/zenith/seller/seller-URL-customisation' }
+            { text: 'Get started as a seller', link: '/zenith/seller/seller-guide' },
+            { text: 'Customize seller profile pages', link: '/zenith/seller/seller-profile-page-settings' },
+            { text: 'Send notifications to sellers', link: '/zenith/seller/seller-notification' },
+            { text: 'Choose currencies for product prices', link: '/zenith/seller/seller-currencies' },
+            { text: 'Add seller policies', link: '/zenith/seller/advanced-seller-policy' },
+            { text: 'Customize the seller menu', link: '/zenith/seller/seller-navigation' },
+            { text: 'Set seller terms & conditions', link: '/zenith/seller/seller-terms-and-conditions' },
+            { text: 'Customize the seller login URL', link: '/zenith/seller/seller-URL-customisation' }
             // { text: 'Seller Updates', link: '/zenith/seller/seller-updates' } 
 
           ]
@@ -147,16 +147,16 @@ markdown: {
           items: [
             { text: 'Add products', link: '/zenith/products/add-products' },
             { text: 'Add products via CSV', link: '/zenith/products/add-products-via-CSV' },
-            { text: 'Amazon S3 Setup', link: '/zenith/products/amazon-s3-setup' },
-            { text: 'Import products', link: '/zenith/products/import-products' },
-            { text: 'Digital products', link: '/zenith/products/digital-products' },
-            { text: 'Directory listing', link: '/zenith/products/directory-listing' },
-            { text: 'Collection sync', link: '/zenith/products/collection-sync' },
-            { text: 'Multilevel collection', link: '/zenith/products/multilevel-collection' },
-            { text: 'Product policy', link: '/zenith/products/product-policy' },  
-            { text: 'Dual sync', link: '/zenith/products/dual-sync' },
-            { text: 'Transaction Charges', link: '/zenith/products/transaction-charges' },
-            { text: 'Handling & Transaction Charges', link: '/zenith/products/handling-and-transaction-charges' },                                             
+            { text: 'Store digital files on Amazon S3', link: '/zenith/products/amazon-s3-setup' },
+            { text: 'Import Shopify products & assign sellers', link: '/zenith/products/import-products' },
+            { text: 'Sell digital products', link: '/zenith/products/digital-products' },
+            { text: 'Link directory listings to checkout pages', link: '/zenith/products/directory-listing' },
+            { text: 'Sync collections from Shopify', link: '/zenith/products/collection-sync' },
+            { text: 'Create multilevel collections', link: '/zenith/products/multilevel-collection' },
+            { text: 'Add product policies', link: '/zenith/products/product-policy' },
+            { text: 'Sync product edits with Shopify (Dual Sync)', link: '/zenith/products/dual-sync' },
+            { text: 'Set transaction fees', link: '/zenith/products/transaction-charges' },
+            { text: 'Set handling & transaction fees', link: '/zenith/products/handling-and-transaction-charges' },
             // { text: 'Products updates', link: '/zenith/products/products-updates' },
           ]
         },
@@ -165,10 +165,10 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: 'Order fulfillment', link: '/zenith/order/order-fulfillment' },
-            { text: 'Partial fulfillment', link: '/zenith/order/partial-fulfillment' },
-            { text: 'Order prepare status', link: '/zenith/order/order-prepare-status' },
-            { text: 'Fraud analysis', link: '/zenith/order/fraud-analysis' },            
+            { text: 'Fulfill orders', link: '/zenith/order/order-fulfillment' },
+            { text: 'Fulfill part of an order', link: '/zenith/order/partial-fulfillment' },
+            { text: 'Update order preparation status', link: '/zenith/order/order-prepare-status' },
+            { text: 'Check orders for fraud risk', link: '/zenith/order/fraud-analysis' },
 
           ]
         },
@@ -177,8 +177,8 @@ markdown: {
           collapsible: true, 
           collapsed: true,
           items: [
-              { text: 'Overview', link: '/zenith/commission/overview' },
-              {text:'Commission type',link:'/zenith/commission/commission-type'}
+              { text: 'How marketplace commission works', link: '/zenith/commission/overview' },
+              {text:'Choose how to calculate commission',link:'/zenith/commission/commission-type'}
           ]
         },
         {
@@ -186,16 +186,16 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: 'Seller payment', link: '/zenith/payment/seller-payment' },
-            { text: 'Stripe', link: '/zenith/payment/stripe' },
-            { text: 'Stripe Transfer', link: '/zenith/payment/stripe-transfer' },
-            { text: 'Stripe configuration', link: '/zenith/payment/stripe-configuration' },
-            { text: 'PayPal', link: '/zenith/payment/paypal' },
-            { text: 'Razorpay-X', link: '/zenith/payment/razorpayx' },
-            { text: 'Mollie Connect', link: '/zenith/payment/mollie-connect' },
-            { text: 'Network payout', link: '/zenith/payment/network-payout' },
-            { text: 'Seller payment configuration', link: '/zenith/payment/seller-payment-configuration' },
-            { text: 'Seller membership payment methods', link: '/zenith/payment/seller-membership-payment-methods' }
+            { text: 'Track earnings & pay sellers', link: '/zenith/payment/seller-payment' },
+            { text: 'Split payments with Stripe Connect', link: '/zenith/payment/stripe' },
+            { text: 'Automate payouts with Stripe Transfer', link: '/zenith/payment/stripe-transfer' },
+            { text: 'Set up Stripe checkout & webhooks', link: '/zenith/payment/stripe-configuration' },
+            { text: 'Automate seller payouts with PayPal', link: '/zenith/payment/paypal' },
+            { text: 'Pay sellers with RazorpayX', link: '/zenith/payment/razorpayx' },
+            { text: 'Route payments with Mollie Connect', link: '/zenith/payment/mollie-connect' },
+            { text: 'Pay sellers via Network International', link: '/zenith/payment/network-payout' },
+            { text: 'Set fees & deductions for seller payouts', link: '/zenith/payment/seller-payment-configuration' },
+            { text: 'Choose how sellers pay for memberships', link: '/zenith/payment/seller-membership-payment-methods' }
 
             // Add more payment-related links here if needed
           ]
@@ -205,8 +205,8 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-              {text:'Mail SMTP',link:'/zenith/mail-configuration/mail-smtp'},
-              {text:'Google OAuth SMTP',link:'/zenith/mail-configuration/google-oauth-smtp'}
+              {text:'Send marketplace emails via SMTP',link:'/zenith/mail-configuration/mail-smtp'},
+              {text:'Set up Gmail SMTP with Google OAuth',link:'/zenith/mail-configuration/google-oauth-smtp'}
             
           ]
         },

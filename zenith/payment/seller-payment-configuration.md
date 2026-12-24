@@ -39,7 +39,7 @@ You can also configure how **shipping costs** and **taxes** should be shared bet
 
 [![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerpayment.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerpayment.webp)  
 [![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentmethods.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentmethods.webp)  
-[![settings](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)  
+[![settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)\
 [![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/autopaysetting.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/autopaysetting.webp)
 
 To learn more about the full seller payment workflow, check the [Complete Payment Flow of the Multivendor Marketplace App](/zenith/payment/seller-payment).
