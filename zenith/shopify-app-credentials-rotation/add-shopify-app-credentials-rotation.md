@@ -1,10 +1,10 @@
 ---
-title: Rotate keys for the seller Shopify app
-description: Rotate a seller's Shopify app client secret and update it in the marketplace seller panel.
+title: How to rotate keys for the Seller Shopify Store Connector app
+description: Rotate the client secret for the Shopify app that connects a seller's store to the marketplace.
 author: Chirag Tyagi
 ---
 
-# Rotate keys for the seller Shopify app
+# How to rotate keys for the Seller Shopify Store Connector app
 
 Rotate the client secret for the Shopify app that a seller uses to connect their store to the Multivendor Marketplace app. The Client ID stays the same. Complete the Shopify Dev Dashboard and seller panel steps in order so the seller connection can use the new secret.
 

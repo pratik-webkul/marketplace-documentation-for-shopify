@@ -403,7 +403,7 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: 'Add Shopify app credentials rotation', link: '/zenith/shopify-app-credentials-rotation/add-shopify-app-credentials-rotation' }
+            { text: 'How to rotate keys for the Seller Shopify Store Connector app', link: '/zenith/shopify-app-credentials-rotation/add-shopify-app-credentials-rotation' }
           ]
         },
         {
