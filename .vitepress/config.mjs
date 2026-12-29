@@ -387,17 +387,17 @@ markdown: {
           {text:'Zone wise shipping',link:'/zenith/marketplace-shipping/zone-wise-shipping'},
           ]
         },
-        // {
-        //   text: 'Whitelisted IPs',
-        //   collapsible: true,
-        //   collapsed: true,
-        //   items: [
-        //     {
-        //       text: 'Whitelisted IPs',
-        //       link: '/zenith/whitelisted-IPs/whitelisted-IPs'
-        //     }
-        //   ]
-        // },
+        {
+          text: 'Whitelisted IPs',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              text: 'Whitelisted IPs',
+              link: '/zenith/whitelisted-IPs/whitelisted-IPs'
+            }
+          ]
+        },
         {
           text: 'Distributed Marketplace',
           collapsible: true,
