@@ -119,7 +119,7 @@ markdown: {
             { text: 'Manage product approvals & permissions', link: '/zenith/configuration/product-configration' },
             { text: 'Manage seller approvals & permissions', link: '/zenith/configuration/seller-configuration' },
             { text: 'Set up the shipping calculator', link: '/zenith/configuration/shipping-calculator' },
-            { text: 'Connect Shopify custom apps', link: '/zenith/configuration/shopify-custom-apps' },
+            { text: 'How to create a custom app in your Shopify store for Multivendor', link: '/zenith/configuration/shopify-custom-apps' },
             // Add more configuration if needed 
           ]
         },
@@ -399,11 +399,11 @@ markdown: {
           ]
         },
         {
-          text: 'Shopify Key Rotation',
+          text: 'Shopify App Credentials Rotation',
           collapsible: true,
           collapsed: true,
           items: [
-            { text: 'How to rotate Shopify app keys', link: '/zenith/configuration/shopify-app-credentials' }
+            { text: 'Add Shopify app credentials rotation', link: '/zenith/shopify-app-credentials-rotation/add-shopify-app-credentials-rotation' }
           ]
         },
         {
