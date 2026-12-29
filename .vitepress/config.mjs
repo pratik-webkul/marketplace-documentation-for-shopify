@@ -108,13 +108,13 @@ markdown: {
           items: [
             { text: 'Set up two-step authentication', link: '/zenith/configuration/2-step-auth-configuration' },
             { text: 'View marketplace analytics', link: '/zenith/configuration/analytics' },
-            { text: 'See what’s new in marketplace settings', link: '/zenith/configuration/configuration-updates' },
+            { text: 'Explore new marketplace settings', link: '/zenith/configuration/configuration-updates' },
             { text: 'Add custom fields for sellers, products & orders', link: '/zenith/configuration/custom-fields' },
             { text: 'Let sellers create discounts', link: '/zenith/configuration/discount-configuration' },
             { text: 'Set business email, currency & units', link: '/zenith/configuration/general-configration' },
             { text: 'Set up order invoices', link: '/zenith/configuration/invoice-configuration' },
             { text: 'Translate marketplace labels', link: '/zenith/configuration/label-translations' },
-            { text: 'Set a minimum order amount', link: '/zenith/configuration/minimum-purchase-amount' },
+            { text: 'Set a minimum order value', link: '/zenith/configuration/minimum-purchase-amount' },
             { text: 'Set a minimum purchase quantity', link: '/zenith/configuration/minimum-purchase-quantity' },
             { text: 'Manage product approvals & permissions', link: '/zenith/configuration/product-configration' },
             { text: 'Manage seller approvals & permissions', link: '/zenith/configuration/seller-configuration' },
@@ -145,8 +145,8 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: 'Add products', link: '/zenith/products/add-products' },
-            { text: 'Add products via CSV', link: '/zenith/products/add-products-via-CSV' },
+            { text: 'Add products manually', link: '/zenith/products/add-products' },
+            { text: 'Import products from a CSV file', link: '/zenith/products/add-products-via-CSV' },
             { text: 'Store digital files on Amazon S3', link: '/zenith/products/amazon-s3-setup' },
             { text: 'Import Shopify products & assign sellers', link: '/zenith/products/import-products' },
             { text: 'Sell digital products', link: '/zenith/products/digital-products' },
@@ -155,7 +155,7 @@ markdown: {
             { text: 'Create multilevel collections', link: '/zenith/products/multilevel-collection' },
             { text: 'Add product policies', link: '/zenith/products/product-policy' },
             { text: 'Sync product edits with Shopify (Dual Sync)', link: '/zenith/products/dual-sync' },
-            { text: 'Set transaction fees', link: '/zenith/products/transaction-charges' },
+            { text: 'Set product transaction fees', link: '/zenith/products/transaction-charges' },
             { text: 'Set handling & transaction fees', link: '/zenith/products/handling-and-transaction-charges' },
             // { text: 'Products updates', link: '/zenith/products/products-updates' },
           ]
@@ -216,7 +216,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Upgraded Features',
+              text: 'Manage failed deliveries, returns & draft orders',
               link: '/zenith/upgraded-features/upgraded-features'
             }
           ]
@@ -227,40 +227,40 @@ markdown: {
           collapsed: true,
           items: 
           [
-          { text: 'Overview', link: '/zenith/featured-app/overview' },
+          { text: 'Explore & enable featured apps', link: '/zenith/featured-app/overview' },
             {
               text: 'Shipping',
               collapsible: true,
               collapsed: true,
               items: [
-                { text: 'Air speed shipping', link: '/zenith/featured-app/shipping/air-speed-shipping' },
-                { text: 'Australia post shipping', link: '/zenith/featured-app/shipping/australia-post-shipping' },
-                { text: 'Bluedart', link: '/zenith/featured-app/shipping/bluedart' },
-                { text: 'Bring shipping', link: '/zenith/featured-app/shipping/bring-shipping' },
-                { text: 'Canada post shipping', link: '/zenith/featured-app/shipping/canada-post-shipping' },
-                { text: 'Delhivery', link: '/zenith/featured-app/shipping/delhivery' },
-                { text: 'DHL express', link: '/zenith/featured-app/shipping/dhl-express' },
-                { text: 'EasyPost shipping', link: '/zenith/featured-app/shipping/easypost-shipping' },
-                { text: 'Easyship', link: '/zenith/featured-app/shipping/easyship' },
-                { text: 'Ecom express shipping', link: '/zenith/featured-app/shipping/ecom-express-shipping' },
-                { text: 'Envia shipping', link: '/zenith/featured-app/shipping/envia-shipping' },
-                { text: 'FedEx shipping', link: '/zenith/featured-app/shipping/fedex-shipping' },
-                { text: 'Japanese shipping', link: '/zenith/featured-app/shipping/japanese-shipping' },
-                { text: 'J&TExpress shipping', link: '/zenith/featured-app/shipping/j&texpress-shipping' },
+                { text: 'Set up AirSpeed shipping', link: '/zenith/featured-app/shipping/air-speed-shipping' },
+                { text: 'Set up Australia Post shipping', link: '/zenith/featured-app/shipping/australia-post-shipping' },
+                { text: 'Set up Blue Dart shipping', link: '/zenith/featured-app/shipping/bluedart' },
+                { text: 'Set up Bring shipping', link: '/zenith/featured-app/shipping/bring-shipping' },
+                { text: 'Set up Canada Post shipping', link: '/zenith/featured-app/shipping/canada-post-shipping' },
+                { text: 'Set up Delhivery shipping', link: '/zenith/featured-app/shipping/delhivery' },
+                { text: 'Set up DHL Express shipping', link: '/zenith/featured-app/shipping/dhl-express' },
+                { text: 'Set up EasyPost shipping', link: '/zenith/featured-app/shipping/easypost-shipping' },
+                { text: 'Set up Easyship shipping', link: '/zenith/featured-app/shipping/easyship' },
+                { text: 'Set up Ecom Express shipping', link: '/zenith/featured-app/shipping/ecom-express-shipping' },
+                { text: 'Set up Envia shipping', link: '/zenith/featured-app/shipping/envia-shipping' },
+                { text: 'Set up FedEx shipping', link: '/zenith/featured-app/shipping/fedex-shipping' },
+                { text: 'Set up Japanese shipping', link: '/zenith/featured-app/shipping/japanese-shipping' },
+                { text: 'Set up J&T Express shipping', link: '/zenith/featured-app/shipping/j&texpress-shipping' },
                 // { text: 'Marketplace shipping', link: '/zenith/featured-app/shipping/marketplace-shipping' },
-                { text: 'PostNL', link: '/zenith/featured-app/shipping/postnl' },
-                { text: 'Sendle shipping', link: '/zenith/featured-app/shipping/sendle-shipping' },
-                { text: 'Shipentegra shipping', link: '/zenith/featured-app/shipping/shipentegra-shipping' },
-                { text: 'Shipmondo', link: '/zenith/featured-app/shipping/shipmondo' },
-                { text: 'Shiprocket shipping', link: '/zenith/featured-app/shipping/shiprocket-shipping' },
-                { text: 'Shipstation', link: '/zenith/featured-app/shipping/shipstation' },
-                { text: 'Shippit shipping', link: '/zenith/featured-app/shipping/shippit-shipping' },
-                { text: 'Sbeedy shipping', link: '/zenith/featured-app/shipping/sbeedy-shipping' },
-                { text: 'Store pickup', link: '/zenith/featured-app/shipping/store-pickup' },
-                { text: 'SwissPost shipping', link: '/zenith/featured-app/shipping/swisspost-shipping' },
-                { text: 'UPS shipping', link: '/zenith/featured-app/shipping/ups-shipping' },
+                { text: 'Set up PostNL shipping', link: '/zenith/featured-app/shipping/postnl' },
+                { text: 'Set up Sendle shipping', link: '/zenith/featured-app/shipping/sendle-shipping' },
+                { text: 'Set up ShipEntegra shipping', link: '/zenith/featured-app/shipping/shipentegra-shipping' },
+                { text: 'Set up Shipmondo shipping', link: '/zenith/featured-app/shipping/shipmondo' },
+                { text: 'Set up Shiprocket shipping', link: '/zenith/featured-app/shipping/shiprocket-shipping' },
+                { text: 'Set up ShipStation shipping', link: '/zenith/featured-app/shipping/shipstation' },
+                { text: 'Set up Shippit shipping', link: '/zenith/featured-app/shipping/shippit-shipping' },
+                { text: 'Set up Sbeedy shipping', link: '/zenith/featured-app/shipping/sbeedy-shipping' },
+                { text: 'Offer in-store pickup', link: '/zenith/featured-app/shipping/store-pickup' },
+                { text: 'Set up Swiss Post shipping', link: '/zenith/featured-app/shipping/swisspost-shipping' },
+                { text: 'Set up UPS shipping', link: '/zenith/featured-app/shipping/ups-shipping' },
                 // { text: 'USPS shipping', link: '/zenith/featured-app/shipping/usps-shipping' },
-                { text: 'Vamaship', link: '/zenith/featured-app/shipping/vamaship' }
+                { text: 'Set up Vamaship shipping', link: '/zenith/featured-app/shipping/vamaship' }
               ]
             },
             {
@@ -268,20 +268,20 @@ markdown: {
               collapsible: true,
               collapsed: true,
               items: [
-                { text: 'Amazon connector', link: '/zenith/featured-app/connector/amazon-connector' },
-                { text: 'BigCommerce connector', link: '/zenith/featured-app/connector/bigcommerce-connector' },
-                { text: 'Dytel POS connector', link: '/zenith/featured-app/connector/dytel-pos-connector' },
-                { text: 'Linnworks connector', link: '/zenith/featured-app/connector/linnworks-connector' },
-                { text: 'Seller Shopify store connector', link: '/zenith/featured-app/connector/seller-shopify-store-connector' },
-                { text: 'Shopify eBay connector', link: '/zenith/featured-app/connector/shopify-ebay-connector' },
-                { text: 'Shopify Etsy connector', link: '/zenith/featured-app/connector/shopify-etsy-connector' },
-                { text: 'Shopify Magento connector', link: '/zenith/featured-app/connector/shopify-magento-connector' },
-                { text: 'Shopify Prestashop connector', link: '/zenith/featured-app/connector/shopify-prestashop-connector' },
-                { text: 'Soopos connector', link: '/zenith/featured-app/connector/soopos-connector' },
-                { text: 'Squarespace connector', link: '/zenith/featured-app/connector/squarespace-connector' },
-                { text: 'SquareUp connector', link: '/zenith/featured-app/connector/squareup-connector' },
-                { text: 'Subscription App Connector', link: '/zenith/featured-app/connector/subscription-app-connector' },
-                { text: 'WooCommerce connector', link: '/zenith/featured-app/connector/woocommerce-connector' }
+                { text: 'Connect Amazon to your marketplace', link: '/zenith/featured-app/connector/amazon-connector' },
+                { text: 'Connect BigCommerce to your marketplace', link: '/zenith/featured-app/connector/bigcommerce-connector' },
+                { text: 'Connect Dytel POS to your marketplace', link: '/zenith/featured-app/connector/dytel-pos-connector' },
+                { text: 'Connect Linnworks to your marketplace', link: '/zenith/featured-app/connector/linnworks-connector' },
+                { text: 'Connect a seller’s Shopify store', link: '/zenith/featured-app/connector/seller-shopify-store-connector' },
+                { text: 'Connect eBay to your marketplace', link: '/zenith/featured-app/connector/shopify-ebay-connector' },
+                { text: 'Connect Etsy to your marketplace', link: '/zenith/featured-app/connector/shopify-etsy-connector' },
+                { text: 'Connect Magento to your marketplace', link: '/zenith/featured-app/connector/shopify-magento-connector' },
+                { text: 'Connect PrestaShop to your marketplace', link: '/zenith/featured-app/connector/shopify-prestashop-connector' },
+                { text: 'Connect SooPOS to your marketplace', link: '/zenith/featured-app/connector/soopos-connector' },
+                { text: 'Connect Squarespace to your marketplace', link: '/zenith/featured-app/connector/squarespace-connector' },
+                { text: 'Connect SquareUp to your marketplace', link: '/zenith/featured-app/connector/squareup-connector' },
+                { text: 'Connect a subscription app for sellers', link: '/zenith/featured-app/connector/subscription-app-connector' },
+                { text: 'Connect WooCommerce to your marketplace', link: '/zenith/featured-app/connector/woocommerce-connector' }
               ]
             },
             {
@@ -289,21 +289,21 @@ markdown: {
               collapsible: true,
               collapsed: true,
               items: [
-                { text: 'Affiliate referral seller', link: '/zenith/featured-app/seller-add-ons/affiliate-referral-seller' },
-                { text: 'Ask a question', link: '/zenith/featured-app/seller-add-ons/ask-a-question' },
-                { text: 'Email marketing', link: '/zenith/featured-app/seller-add-ons/email-marketing' },
-                { text: 'Print on demand-dynamic mockups', link: '/zenith/featured-app/seller-add-ons/print-on-demand-dynamic-mockups' },
-                { text: 'PWA', link: '/zenith/featured-app/seller-add-ons/pwa' },
-                { text: 'Seller and customer badge', link: '/zenith/featured-app/seller-add-ons/seller-and-customer-badge' },
-                { text: 'Seller buyer chat', link: '/zenith/featured-app/seller-add-ons/seller-buyer-chat' },
-                { text: 'Seller KYC', link: '/zenith/featured-app/seller-add-ons/seller-KYC' },
-                { text: 'Seller membership', link: '/zenith/featured-app/seller-add-ons/seller-membership' },
-                { text: 'Seller tags and categories', link: '/zenith/featured-app/seller-add-ons/seller-tags-and-categories' },
-                { text: 'Seller time slot management', link: '/zenith/featured-app/seller-add-ons/seller-time-slot-management' },
-                { text: 'Seller vacation app', link: '/zenith/featured-app/seller-add-ons/seller-vacation-app' },
-                { text: 'Social media login', link: '/zenith/featured-app/seller-add-ons/social-media-login' },
+                { text: 'Set up affiliate & referral donations', link: '/zenith/featured-app/seller-add-ons/affiliate-referral-seller' },
+                { text: 'Let customers ask sellers questions', link: '/zenith/featured-app/seller-add-ons/ask-a-question' },
+                { text: 'Set up email marketing', link: '/zenith/featured-app/seller-add-ons/email-marketing' },
+                { text: 'Create dynamic print-on-demand mockups', link: '/zenith/featured-app/seller-add-ons/print-on-demand-dynamic-mockups' },
+                { text: 'Enable the seller web app (PWA)', link: '/zenith/featured-app/seller-add-ons/pwa' },
+                { text: 'Add seller & customer badges', link: '/zenith/featured-app/seller-add-ons/seller-and-customer-badge' },
+                { text: 'Enable chat between sellers & buyers', link: '/zenith/featured-app/seller-add-ons/seller-buyer-chat' },
+                { text: 'Verify seller identity with KYC', link: '/zenith/featured-app/seller-add-ons/seller-KYC' },
+                { text: 'Create seller membership plans', link: '/zenith/featured-app/seller-add-ons/seller-membership' },
+                { text: 'Organize sellers with tags & categories', link: '/zenith/featured-app/seller-add-ons/seller-tags-and-categories' },
+                { text: 'Set seller store opening hours', link: '/zenith/featured-app/seller-add-ons/seller-time-slot-management' },
+                { text: 'Enable vacation mode for sellers', link: '/zenith/featured-app/seller-add-ons/seller-vacation-app' },
+                { text: 'Let sellers sign in with social media', link: '/zenith/featured-app/seller-add-ons/social-media-login' },
                 // { text: 'Social network tabs', link: '/zenith/featured-app/seller-add-ons/social-network-tabs' },
-                { text: 'WhatsApp integration', link: '/zenith/featured-app/seller-add-ons/whatsapp-integration' }
+                { text: 'Connect WhatsApp to your marketplace', link: '/zenith/featured-app/seller-add-ons/whatsapp-integration' }
               ]
             },
             {
@@ -311,31 +311,31 @@ markdown: {
               collapsible: true,
               collapsed: true,
               items: [
-                { text: 'Artist product design', link: '/zenith/featured-app/marketplace-product-add-ons/artist-product-design' },
-                { text: 'Booking product', link: '/zenith/featured-app/marketplace-product-add-ons/booking-product' },
-                { text: 'Crowdfunding', link: '/zenith/featured-app/marketplace-product-add-ons/crowdfunding' },
-                { text: 'Custom options', link: '/zenith/featured-app/marketplace-product-add-ons/custom-options' },
-                { text: 'Daily deals', link: '/zenith/featured-app/marketplace-product-add-ons/daily-deals' },
-                { text: 'Delivery boy integration', link: '/zenith/featured-app/marketplace-product-add-ons/delivery-boy-integration' },
-                { text: 'Delivery slot management', link: '/zenith/featured-app/marketplace-product-add-ons/delivery-slot-management' },
-                { text: 'E-signature', link: '/zenith/featured-app/marketplace-product-add-ons/e-signature' },
-                { text: 'Favorite product | seller', link: '/zenith/featured-app/marketplace-product-add-ons/favorite-product-seller' },
-                { text: 'Global product', link: '/zenith/featured-app/marketplace-product-add-ons/global-product' },
-                { text: 'Manage Global Product Stock', link: '/zenith/featured-app/marketplace-product-add-ons/global-product-stock' },
-                { text: 'Indian GST', link: '/zenith/featured-app/marketplace-product-add-ons/indian-gst' },
-                { text: 'Live commerce', link: '/zenith/featured-app/marketplace-product-add-ons/live-commerce' },
-                { text: 'Make an offer', link: '/zenith/featured-app/marketplace-product-add-ons/make-an-offer' },
-                { text: 'Pack product integration', link: '/zenith/featured-app/marketplace-product-add-ons/pack-product-integration' },
-                { text: 'Pay what you want', link: '/zenith/featured-app/marketplace-product-add-ons/pay-what-you-want' },
-                { text: 'Preorder integration', link: '/zenith/featured-app/marketplace-product-add-ons/preorder-integration' },
-                { text: 'Product auction for seller', link: '/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller' },
-                { text: 'Product expiry', link: '/zenith/featured-app/marketplace-product-add-ons/product-expiry' },
-                { text: 'Product feed', link: '/zenith/featured-app/marketplace-product-add-ons/product-feed' },
-                { text: 'Product review', link: '/zenith/featured-app/marketplace-product-add-ons/product-review' },
-                { text: 'Size Chart', link: '/zenith/featured-app/marketplace-product-add-ons/size-chart' },
-                { text: 'Slot pricing', link: '/zenith/featured-app/marketplace-product-add-ons/slot-pricing' },
-                { text: 'Sponsored product', link: '/zenith/featured-app/marketplace-product-add-ons/sponsored-product' },
-                { text: 'Stock management', link: '/zenith/featured-app/marketplace-product-add-ons/stock-management' }
+                { text: 'Let artists design products', link: '/zenith/featured-app/marketplace-product-add-ons/artist-product-design' },
+                { text: 'Create bookable products', link: '/zenith/featured-app/marketplace-product-add-ons/booking-product' },
+                { text: 'Launch crowdfunding campaigns', link: '/zenith/featured-app/marketplace-product-add-ons/crowdfunding' },
+                { text: 'Add custom product options', link: '/zenith/featured-app/marketplace-product-add-ons/custom-options' },
+                { text: 'Schedule daily deals', link: '/zenith/featured-app/marketplace-product-add-ons/daily-deals' },
+                { text: 'Assign & track deliveries with Delivery Boy', link: '/zenith/featured-app/marketplace-product-add-ons/delivery-boy-integration' },
+                { text: 'Set up delivery time slots', link: '/zenith/featured-app/marketplace-product-add-ons/delivery-slot-management' },
+                { text: 'Collect e-signatures', link: '/zenith/featured-app/marketplace-product-add-ons/e-signature' },
+                { text: 'Let buyers save favorite products & sellers', link: '/zenith/featured-app/marketplace-product-add-ons/favorite-product-seller' },
+                { text: 'Let multiple sellers list a global product', link: '/zenith/featured-app/marketplace-product-add-ons/global-product' },
+                { text: 'Manage stock for global products', link: '/zenith/featured-app/marketplace-product-add-ons/global-product-stock' },
+                { text: 'Set up Indian GST', link: '/zenith/featured-app/marketplace-product-add-ons/indian-gst' },
+                { text: 'Sell products with live commerce', link: '/zenith/featured-app/marketplace-product-add-ons/live-commerce' },
+                { text: 'Let buyers make offers', link: '/zenith/featured-app/marketplace-product-add-ons/make-an-offer' },
+                { text: 'Sell products in packs', link: '/zenith/featured-app/marketplace-product-add-ons/pack-product-integration' },
+                { text: 'Let buyers pay what they want', link: '/zenith/featured-app/marketplace-product-add-ons/pay-what-you-want' },
+                { text: 'Accept product preorders', link: '/zenith/featured-app/marketplace-product-add-ons/preorder-integration' },
+                { text: 'Let sellers run product auctions', link: '/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller' },
+                { text: 'Set product expiry dates', link: '/zenith/featured-app/marketplace-product-add-ons/product-expiry' },
+                { text: 'Add products in bulk with Product Feed', link: '/zenith/featured-app/marketplace-product-add-ons/product-feed' },
+                { text: 'Collect product reviews', link: '/zenith/featured-app/marketplace-product-add-ons/product-review' },
+                { text: 'Add product size charts', link: '/zenith/featured-app/marketplace-product-add-ons/size-chart' },
+                { text: 'Set prices by customer tag & quantity (Slot Pricing)', link: '/zenith/featured-app/marketplace-product-add-ons/slot-pricing' },
+                { text: 'Promote sponsored products', link: '/zenith/featured-app/marketplace-product-add-ons/sponsored-product' },
+                { text: 'Manage product stock', link: '/zenith/featured-app/marketplace-product-add-ons/stock-management' }
               ]
             },
             {
@@ -343,15 +343,15 @@ markdown: {
               collapsible: true,
               collapsed: true,
               items: [
-                { text: 'Chat GPT', link: '/zenith/featured-app/marketplace-other-add-ons/chat-gpt' },
-                { text: 'Easy group buy app', link: '/zenith/featured-app/marketplace-other-add-ons/easy-group-buy' },
-                { text: 'Influencer Marketplace', link: '/zenith/featured-app/marketplace-other-add-ons/influencer-marketplace' },
-                { text: 'Locate your pickup store', link: '/zenith/featured-app/marketplace-other-add-ons/locate-your-pickup-store' },
-                { text: 'Marketplace UGC', link: '/zenith/featured-app/marketplace-other-add-ons/marketplace-ugc' },
+                { text: 'Generate product descriptions with ChatGPT', link: '/zenith/featured-app/marketplace-other-add-ons/chat-gpt' },
+                { text: 'Set up group purchases with Easy Group Buy', link: '/zenith/featured-app/marketplace-other-add-ons/easy-group-buy' },
+                { text: 'Set up an influencer marketplace', link: '/zenith/featured-app/marketplace-other-add-ons/influencer-marketplace' },
+                { text: 'Help buyers find pickup stores', link: '/zenith/featured-app/marketplace-other-add-ons/locate-your-pickup-store' },
+                { text: 'Show customer content on product pages (UGC)', link: '/zenith/featured-app/marketplace-other-add-ons/marketplace-ugc' },
                 // { text: 'Multivendor database backup', link: '/zenith/featured-app/marketplace-other-add-ons/multivendor-database-backup' },
-                { text: 'Seller blog', link: '/zenith/featured-app/marketplace-other-add-ons/seller-blog' },
-                { text: 'Subscription product with Stripe Connect', link: '/zenith/featured-app/marketplace-other-add-ons/subscription-product-with-stripe-connect' },
-                { text: 'Watermark', link: '/zenith/featured-app/marketplace-other-add-ons/watermark' }
+                { text: 'Publish seller blog posts', link: '/zenith/featured-app/marketplace-other-add-ons/seller-blog' },
+                { text: 'Sell subscriptions with Stripe Connect', link: '/zenith/featured-app/marketplace-other-add-ons/subscription-product-with-stripe-connect' },
+                { text: 'Add watermarks to product images', link: '/zenith/featured-app/marketplace-other-add-ons/watermark' }
               ]
             },
             {
@@ -359,18 +359,18 @@ markdown: {
               collapsible: true,
               collapsed: true,
               items:[
-                { text: 'Admin staff', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/admin-staff' },
-                { text: 'Customer order management', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/customer-order-management' },
-                { text: 'Hyperlocal marketplace', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/hyperlocal-marketplace' },
-                { text: 'Multi location inventory', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/multi-location-inventory' },
-                { text: 'Multi location inventory + Store Pickup', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/multi-location-inventory-store-pickup' },               
-                { text: 'Multivendor API', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/multivendor-api' },
-                { text: 'Route insurance', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/route-insurance' },
-                { text: 'Seller staff', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/seller-staff' },
-                { text: 'SMS alert', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/sms-alert' },
-                { text: 'Split cart', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/split-cart' },
-                { text: 'Weglot translation', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/weglot-translation' }, 
-                { text: 'ZOHO integration', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/zoho-integration' }               
+                { text: 'Manage admin staff permissions', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/admin-staff' },
+                { text: 'Manage customer order returns & refunds', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/customer-order-management' },
+                { text: 'Enable location filters with Hyperlocal', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/hyperlocal-marketplace' },
+                { text: 'Track inventory across locations', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/multi-location-inventory' },
+                { text: 'Offer pickup at multiple inventory locations', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/multi-location-inventory-store-pickup' },
+                { text: 'Set up Multivendor API access', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/multivendor-api' },
+                { text: 'Offer shipping insurance with Route', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/route-insurance' },
+                { text: 'Manage seller staff permissions', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/seller-staff' },
+                { text: 'Set up SMS alerts', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/sms-alert' },
+                { text: 'Split the cart by seller', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/split-cart' },
+                { text: 'Translate your marketplace with Weglot', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/weglot-translation' },
+                { text: 'Sync seller details with Zoho', link: '/zenith/featured-app/marketplace-miscellaneous-add-ons/zoho-integration' }
               ]
             }
           ]
@@ -380,11 +380,11 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-          {text:'Marketplace shipping',link:'/zenith/marketplace-shipping/marketplace-shipping'},
-          {text:'Country wise shipping',link:'/zenith/marketplace-shipping/country-wise-shipping'},
-          {text:'Multiple shipping',link:'/zenith/marketplace-shipping/multiple-shipping'},
-          {text:'Postcode shipping',link:'/zenith/marketplace-shipping/postcode-shipping'},  
-          {text:'Zone wise shipping',link:'/zenith/marketplace-shipping/zone-wise-shipping'},
+          {text:'Set up marketplace shipping',link:'/zenith/marketplace-shipping/marketplace-shipping'},
+          {text:'Set shipping rates by country',link:'/zenith/marketplace-shipping/country-wise-shipping'},
+          {text:'Create multiple shipping methods for sellers',link:'/zenith/marketplace-shipping/multiple-shipping'},
+          {text:'Set shipping rates by postcode',link:'/zenith/marketplace-shipping/postcode-shipping'},
+          {text:'Set shipping rates by zone',link:'/zenith/marketplace-shipping/zone-wise-shipping'},
           ]
         },
         {
@@ -393,7 +393,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Whitelisted IPs',
+              text: 'Find marketplace IP addresses to whitelist',
               link: '/zenith/whitelisted-IPs/whitelisted-IPs'
             }
           ]
@@ -412,7 +412,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Distributed Marketplace',
+              text: 'Assign orders in a distributed marketplace',
               link: '/zenith/distributed-marketplace/distributed-marketplace'
             }
           ]
@@ -423,7 +423,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Hyperlocal marketplace',
+              text: 'How a hyperlocal marketplace works',
               link: '/zenith/hyperlocal-marketplace/hyperlocal-marketplace'
             }
           ]
@@ -434,11 +434,11 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'E book marketplace',
+              text: 'Sell e-books from multiple sellers',
               link: '/zenith/digital-marketplace/e-book-marketplace'
             },
             {
-              text: 'Music marketplace',
+              text: 'Sell music from multiple sellers',
               link: '/zenith/digital-marketplace/music-marketplace'
             }
           ]
@@ -449,7 +449,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'B2B marketplace',
+              text: 'Set up B2B pricing for business buyers',
               link: '/zenith/B2B-marketplace/B2B-marketplace'
             }
           ]
@@ -460,7 +460,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'C2C marketplace',
+              text: 'How customer-to-customer selling works (C2C)',
               link: '/zenith/C2C-marketplace/C2C-marketplace'
             }
           ]
@@ -471,7 +471,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Auction marketplace',
+              text: 'How an auction marketplace works',
               link: '/zenith/auction-marketplace/auction-marketplace'
             }
           ]
@@ -482,15 +482,15 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Appointment & Booking Marketplace',
+              text: 'Offer appointments & bookings',
               link: '/zenith/service-based-marketplace/appointment-&-booking-marketplace'
             },
             {
-              text: 'Rental Marketplace',
+              text: 'How a rental marketplace works',
               link: '/zenith/service-based-marketplace/rental-marketplace'
             },
             {
-              text: 'Service Marketplace',
+              text: 'Sell services through your marketplace',
               link: '/zenith/service-based-marketplace/service-marketplace'
             }                        
           ]
@@ -524,7 +524,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Crowdfunding marketplace',
+              text: 'Compare crowdfunding models',
               link: '/zenith/crowdfunding-marketplace/crowdfunding-marketplace'
             }
           ]
@@ -535,7 +535,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Freelancing marketplace',
+              text: 'How a freelancing marketplace works',
               link: '/zenith/freelancing-marketplace/freelancing-marketplace'
             }
           ]
@@ -546,11 +546,11 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Artist Marketplace',
+              text: 'Create a marketplace for artists',
               link: '/zenith/creator-&-print-on-demand-marketplace/artist-marketplace'
             },
             {
-              text: 'Print-on-Demand Marketplace',
+              text: 'Build a print-on-demand marketplace',
               link: '/zenith/creator-&-print-on-demand-marketplace/print-on-demand-marketplace'
             }
           ]
@@ -561,7 +561,7 @@ markdown: {
           collapsed: true,
           items: [
             {
-              text: 'Digital Storage',
+              text: 'Check which files use digital storage',
               link: '/zenith/digital-storage/digital-storage'
             }
           ]
