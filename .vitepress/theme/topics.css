@@ -5,6 +5,7 @@
   --icon-globe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a9 9 0 11-18 0 9 9 0 0118 0 M3 12h18 M12 3q-8 9 0 18 8-9 0-18'/%3E%3C/svg%3E");
   --icon-shop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10v11h16V10 M2 9l3-6h14l3 6q-3 5-7 0-3 5-6 0-4 5-7 0 M9 21v-6h6v6'/%3E%3C/svg%3E");
   --icon-edit: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 16L17 3l4 4L8 20l-5 1z M14 6l4 4'/%3E%3C/svg%3E");
+  --icon-key: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M14 14a6 6 0 1 0-4-4l-8 8v4h4v-3h3v-3h3z'/%3E%3Ccircle cx='17' cy='7' r='1'/%3E%3C/svg%3E");
   --icon-shield: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M8 12l3 3 5-6'/%3E%3C/svg%3E");
   --icon-pause: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 12a10 10 0 11-20 0 10 10 0 0120 0 M9 9v6 M15 9v6'/%3E%3C/svg%3E");
   --icon-book: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 3h6a3 3 0 013 3v15q-2-2-4-2H3V3z M13 6q0-3 4-3h4v16h-5l-3 2'/%3E%3C/svg%3E");
@@ -40,6 +41,7 @@
 .group:has(a[href*="/zenith/featured-app/"]) { --section-icon: var(--icon-apps); }
 .group:has(a[href*="/zenith/marketplace-shipping/"]) { --section-icon: var(--icon-truck); }
 .group:has(a[href*="/zenith/whitelisted-IPs/"]) { --section-icon: var(--icon-shield); }
+.group:has(a[href*="/zenith/configuration/shopify-app-credentials"]) { --section-icon: var(--icon-key); }
 .group:has(a[href*="/zenith/distributed-marketplace/"]) { --section-icon: var(--icon-globe); }
 .group:has(a[href*="/zenith/hyperlocal-marketplace/"]) { --section-icon: var(--icon-pin); }
 .group:has(a[href*="/zenith/digital-marketplace/"]) { --section-icon: var(--icon-book); }
@@ -66,17 +68,18 @@
   #VPSidebarNav > .group:nth-of-type(10) { --section-icon: var(--icon-apps); }
   #VPSidebarNav > .group:nth-of-type(11) { --section-icon: var(--icon-truck); }
   #VPSidebarNav > .group:nth-of-type(12) { --section-icon: var(--icon-shield); }
-  #VPSidebarNav > .group:nth-of-type(13) { --section-icon: var(--icon-globe); }
-  #VPSidebarNav > .group:nth-of-type(14) { --section-icon: var(--icon-pin); }
-  #VPSidebarNav > .group:nth-of-type(15) { --section-icon: var(--icon-book); }
-  #VPSidebarNav > .group:nth-of-type(16) { --section-icon: var(--icon-briefcase); }
-  #VPSidebarNav > .group:nth-of-type(17) { --section-icon: var(--icon-people); }
-  #VPSidebarNav > .group:nth-of-type(18) { --section-icon: var(--icon-hammer); }
-  #VPSidebarNav > .group:nth-of-type(19) { --section-icon: var(--icon-calendar); }
-  #VPSidebarNav > .group:nth-of-type(20) { --section-icon: var(--icon-chart); }
-  #VPSidebarNav > .group:nth-of-type(21) { --section-icon: var(--icon-briefcase); }
-  #VPSidebarNav > .group:nth-of-type(22) { --section-icon: var(--icon-edit); }
-  #VPSidebarNav > .group:nth-of-type(23) { --section-icon: var(--icon-storage); }
+  #VPSidebarNav > .group:nth-of-type(13) { --section-icon: var(--icon-key); }
+  #VPSidebarNav > .group:nth-of-type(14) { --section-icon: var(--icon-globe); }
+  #VPSidebarNav > .group:nth-of-type(15) { --section-icon: var(--icon-pin); }
+  #VPSidebarNav > .group:nth-of-type(16) { --section-icon: var(--icon-book); }
+  #VPSidebarNav > .group:nth-of-type(17) { --section-icon: var(--icon-briefcase); }
+  #VPSidebarNav > .group:nth-of-type(18) { --section-icon: var(--icon-people); }
+  #VPSidebarNav > .group:nth-of-type(19) { --section-icon: var(--icon-hammer); }
+  #VPSidebarNav > .group:nth-of-type(20) { --section-icon: var(--icon-calendar); }
+  #VPSidebarNav > .group:nth-of-type(21) { --section-icon: var(--icon-chart); }
+  #VPSidebarNav > .group:nth-of-type(22) { --section-icon: var(--icon-briefcase); }
+  #VPSidebarNav > .group:nth-of-type(23) { --section-icon: var(--icon-edit); }
+  #VPSidebarNav > .group:nth-of-type(24) { --section-icon: var(--icon-storage); }
 }
 
 .link[href*="analytics" i] { --topic-icon: var(--icon-chart); }
@@ -101,3 +104,5 @@
 .link[href*="/zenith/introduction/seller-design"] { --topic-icon: var(--icon-edit); }
 .link[href*="/zenith/introduction/recaptcha"] { --topic-icon: var(--icon-shield); }
 .link[href*="/zenith/introduction/pause-plan"] { --topic-icon: var(--icon-pause); }
+
+.link[href*="/zenith/configuration/shopify-app-credentials"] { --topic-icon: var(--icon-key); }

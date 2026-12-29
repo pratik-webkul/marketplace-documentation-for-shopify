@@ -399,6 +399,14 @@ markdown: {
           ]
         },
         {
+          text: 'Shopify Key Rotation',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            { text: 'How to rotate Shopify app keys', link: '/zenith/configuration/shopify-app-credentials' }
+          ]
+        },
+        {
           text: 'Distributed Marketplace',
           collapsible: true,
           collapsed: true,
