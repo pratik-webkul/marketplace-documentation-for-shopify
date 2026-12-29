@@ -174,7 +174,11 @@ You can also verify the configured IP addresses in the rules section.
 
 **Your IP addresses are now successfully whitelisted in the Shopify Custom App.**
 
+### Step 5: View and Copy Whitelisted IP Addresses
 
+You can view the complete list of whitelisted IP addresses and copy them from the following section:
+
+[View Whitelisted IP Addresses](/zenith/whitelisted-IPs/whitelisted-IPs)
 
  LEGACY WORKFLOW (Old)
 --------------
