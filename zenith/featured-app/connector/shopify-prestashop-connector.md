@@ -269,10 +269,16 @@ Select **Add new webservice key** at the top right of the Webservice page.
 
 1. Select **Generate** to create a 32-character key.
 2. Enter a distinct **Key description**, such as `Marketplace connector – replacement`. Leave **Enable webservice key** set to **Yes**.
-3. Match the [resource permissions required by the connector](#permissions-required-in-prestashop-for-sellers) to the permissions on the working key.
+3. Under **Permissions**, give the new key the same permissions as the old key. Open the old key in another tab and compare them one by one. You can also check the [permissions required by the connector](#permissions-required-in-prestashop-for-sellers).
 4. Copy the new key securely and select **Save**.
 
 [![Generate button, enabled webservice key and resource permissions on the new key form](/image/key-rotation/prestashop-generate.svg)](/image/key-rotation/prestashop-generate.svg)
+
+::: warning IMPORTANT
+The new webservice key must have **the same permissions as the old key**. A missing permission can stop product import, inventory or order sync.
+:::
+
+Ask your hosting provider to [whitelist the marketplace IP addresses](#allow-marketplace-ips) before you test the new key.
 
 ### Step 3. Replace the access token in the seller panel
 
@@ -443,10 +449,9 @@ the option names can be then mapped with their desired Shopify option names.
 
 [![option-name-mapping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseventeen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseventeen.webp)
 
-**The Multi-vendor Marketplace app server IP-**
+## Allow the marketplace IP addresses {#allow-marketplace-ips}
 
-
-Please whitelist all the following IP addresses at your end:
+Ask your PrestaShop hosting provider to whitelist the marketplace IP addresses, so that requests coming from these IPs are allowed. Whitelist only the IPs given in our [Whitelisted IPs](../../whitelisted-IPs/whitelisted-IPs.md) guide, also listed below. If they are blocked, the connector cannot reach your store, even with a valid webservice key.
 
 ```text
 13.215.19.53

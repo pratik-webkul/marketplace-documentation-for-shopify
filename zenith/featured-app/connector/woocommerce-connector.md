@@ -49,9 +49,20 @@ Eligibility for a product to be imported into the multivendor app as well as on 
 *   The number of **variants/variations cannot be more than 100** as Shopify allows only up to 100 variants.
 *   The product should not be "**downloadable"** or **"virtual**".
 *   The product should be "**purchasable**" (Product should have quantity OR price).
-*   The Multi-vendor Marketplace app **server IPs must be whitelisted** -
+*   The Multi-vendor Marketplace app **server IPs must be whitelisted**. See [Allow the marketplace IP addresses](#allow-marketplace-ips).
 
-Please whitelist all the following IP addresses at your end:
+**Important Note:-** Please make sure that the Woocommerce Store URL of Your seller is accessible from the code end i.e.
+
+Store URL must return with "200 or 201 OK" status for successful integration with the app.
+
+**Please ask Your Sellers to contact their Store manager to make the store URL accessible from the code end.** 
+
+Also **NOTE**:-  
+No of Woocommerce Product's attributes will be equal to its Variant's attributes count. Otherwise, Products will not be synced properly & products will not get published to your store.
+
+## Allow the marketplace IP addresses {#allow-marketplace-ips}
+
+Ask your WordPress hosting provider to whitelist the marketplace IP addresses, so that requests coming from these IPs are allowed. Whitelist only the IPs given in our [Whitelisted IPs](../../whitelisted-IPs/whitelisted-IPs.md) guide, also listed below. If they are blocked, the connector cannot reach your store, even with valid API keys.
 
 ```text
 13.215.19.53
@@ -68,15 +79,6 @@ Please whitelist all the following IP addresses at your end:
 13.250.79.108
 3.1.34.177
 ```
-
-**Important Note:-** Please make sure that the Woocommerce Store URL of Your seller is accessible from the code end i.e.
-
-Store URL must return with "200 or 201 OK" status for successful integration with the app.
-
-**Please ask Your Sellers to contact their Store manager to make the store URL accessible from the code end.** 
-
-Also **NOTE**:-  
-No of Woocommerce Product's attributes will be equal to its Variant's attributes count. Otherwise, Products will not be synced properly & products will not get published to your store.
 
  How to activate
 -----------------
@@ -196,10 +198,12 @@ If your WooCommerce store is already connected, keep the current key active unti
 ### Step 1. Generate a new key pair in WordPress
 
 1. Open **WooCommerce → Settings → Advanced → REST API** and select **Add key**.
-2. Enter a distinct description, such as `Marketplace connector – December 2026`. Select the WordPress user who manages the connection and set **Permissions** to **Read/Write**.
+2. Enter a distinct description, such as `Marketplace connector – December 2026`. Select the WordPress user who manages the connection and set **Permissions** to the same level as the old key. The connector needs **Read/Write**.
 3. Select **Generate API key**. Copy both the **Consumer key** and **Consumer secret** before leaving the page. WooCommerce only displays the secret once.
 
 [![Add key on the WooCommerce REST API settings page](https://woocommerce.com/wp-content/uploads/2014/02/Creating-a-REST-API-key-for-WooCommerce.png?w=980)](https://woocommerce.com/wp-content/uploads/2014/02/Creating-a-REST-API-key-for-WooCommerce.png?w=980)
+
+Ask your hosting provider to [whitelist the marketplace IP addresses](#allow-marketplace-ips) before you test the new keys.
 
 ### Step 2. Update the keys in the marketplace seller panel
 

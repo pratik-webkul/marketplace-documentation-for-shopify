@@ -41,6 +41,23 @@ Apply these steps in the same task as the content change, without waiting for a 
 
 Run the guide checks below and `git diff --check`. Verify the affected local routes in the production build. For UI changes, test desktop and mobile navigation, keyboard access and the changed controls. Check for broken requests and browser errors. When changing animation, media or loading behavior, compare initial requests and compressed page assets with the previous build. Avoid new eager embeds, large assets or background downloads. Report which guide, category, bubble or video was added and any remaining verification gaps.
 
+## Work the way the author expects
+
+- Requests usually arrive in Hinglish. Reply in Hinglish and keep the guides in English.
+- When the author asks only whether something is possible, or asks to see it first, answer without editing. For a multi-page rewrite they asked to review file by file, confirm before each file.
+- Add content to the existing guide as an indexed H2 with a stable `{#anchor}` unless a new page is requested. A separate topic gets its own sidebar group, not a place inside Configuration.
+- Leave out drafting notes, screenshot-viewing instructions and other text the reader does not need.
+- Put must-not-miss conditions in a `::: warning IMPORTANT` block.
+
+## Screenshots
+
+- Highlight the controls used in each step with a red box. Hide account names, store URLs, app IDs, client IDs, keys, secrets and QR codes, keeping enough of the page to show where to click. Prefer WebP and save under `public/image/<topic>/`.
+
+## Key rotation and IP access
+
+- A rotation section covers creating the new credential, giving it the same permissions as the old one, updating the seller panel, testing, then retiring the old one. Check the provider's official docs for how long an old secret stays valid.
+- Add the IP allowlisting step only where the marketplace connects into the reader’s own server or a provider offers an IP setting, such as PrestaShop and WooCommerce. Leave it out where neither applies, such as the Amazon connector. Link to `zenith/whitelisted-IPs/whitelisted-IPs.md`, the source of truth for the list. When the list changes, search `zenith/` for copies and update them all.
+
 ## Avoid duplicate navigation
 
 Compare proposed guides with existing sidebar destinations. If a full guide replaces another, carry over all unique instructions, warnings, examples, FAQs, relevant screenshots and support links before commenting out the duplicate sidebar entry in `.vitepress/config.mjs`. Comment out the whole group when it would be empty. Explain where the content moved and preserve the original file and working URL. Keep detailed references and multi-topic pages visible when a shorter guide links to them. Verify both the combined guide and the old route after building.
