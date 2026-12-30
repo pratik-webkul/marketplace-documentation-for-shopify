@@ -70,3 +70,19 @@ Preserve existing attribution on legacy pages unless asked to change it. From th
 ## Improve with the project
 
 At the end of each documentation task, review explicit recurring preferences, corrections and verified workflow changes. When a durable convention changes, update the relevant paragraph here in the same task. Keep the checker and examples aligned, test the changed behavior and report what changed. Replace obsolete instructions. Keep one-off requests, private data, chat history and evolving product facts out of this skill. If there is no lasting change, leave the skill unchanged.
+
+## Push changes on request
+
+When the user asks to push this repository, run these commands in order from the repository root. Stage all changes with `git add .` as requested. Preserve local edits and stop on errors or merge conflicts before continuing.
+
+```bash
+git checkout pratik-local
+git pull origin pratik-local
+
+git checkout chirag
+git merge pratik-local
+
+git add .
+git commit -m "new changes"
+git push
+```

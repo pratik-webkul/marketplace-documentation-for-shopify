@@ -6,12 +6,6 @@ author: Chirag Tyagi
 
 # Rotate the PayPal Payout secret
 
-## Ask PayPal to whitelist the marketplace IP addresses
-
-Open [IP addresses to whitelist](../whitelisted-IPs/whitelisted-IPs#ip-addresses-to-whitelist) and copy the full list. Ask PayPal Support to allow all of these marketplace server IP addresses for your PayPal Payouts integration. Confirm with PayPal that the addresses are allowed before switching keys. Never include your secret key in the request.
-
-Select any screenshot to open it at full size. Red outlines mark the controls used in each step.
-
 ## Step 1. Edit your existing PayPal app {#generate-a-secret-in-paypal}
 
 1. Sign in to [PayPal Developer](https://developer.paypal.com/) with the account that owns your payout app.
@@ -32,6 +26,8 @@ Select any screenshot to open it at full size. Red outlines mark the controls us
 
 ## Step 3. Save the second key in MVM {#update-multivendor-marketplace-mvm}
 
+Before switching keys, [confirm IP whitelisting with PayPal](#ask-paypal-to-whitelist-the-marketplace-ip-addresses).
+
 1. In the MVM admin panel, open **Payment → Seller Payment Configuration**.
 2. Open **PayPal Payout Configuration** for **PayPal**. Paste **Secret key 2** into **PayPal Secret Key**.
 3. Leave **PayPal Client ID**, **AutoPay to Seller** and the payout schedule unchanged. Save the configuration.
@@ -49,6 +45,12 @@ Check the next scheduled payout in MVM and PayPal activity. Match the recipient,
 3. Click **⋮** beside the **old key** and choose **Disable**. If you’re sure you no longer need it, you can choose **Delete** instead. Keep **Secret key 2** active.
 
 [![Menu beside the original Secret key 1 showing Disable and Delete while Secret key 2 remains in place](/image/key-rotation/paypal-retire.png)](/image/key-rotation/paypal-retire.png)
+
+## Ask PayPal to whitelist the marketplace IP addresses
+
+::: warning IMPORTANT NOTE
+Open [IP addresses to whitelist](../whitelisted-IPs/whitelisted-IPs#ip-addresses-to-whitelist) and copy the full list. Ask PayPal Support to allow all of these marketplace server IP addresses for your PayPal Payouts integration. Confirm with PayPal that the addresses are allowed before switching keys. Never include your secret key in the request.
+:::
 
 ### SCHEDULE DEMO
 

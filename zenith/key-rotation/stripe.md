@@ -8,8 +8,6 @@ author: Chirag Tyagi
 
 Use this guide for [Stripe Connect](../payment/stripe) or [Stripe Transfer](../payment/stripe-transfer). Before you start, check which integrations use the same key so you can update them before it expires. The screenshots show a Stripe sandbox.
 
-Select any screenshot to open it at full size. Red outlines mark the controls used in each step.
-
 ## Step 1. Open API keys in Stripe {#rotate-the-key-in-stripe}
 
 Sign in to the [Stripe Dashboard](https://dashboard.stripe.com/) and select the account connected to Multivendor Marketplace (MVM). Choose the sandbox for testing or live mode for real transactions. Under **Shortcuts**, click [API keys](https://dashboard.stripe.com/apikeys).
