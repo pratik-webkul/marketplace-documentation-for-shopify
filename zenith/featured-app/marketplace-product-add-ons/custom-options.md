@@ -398,7 +398,7 @@ For example, limited edition engravings, seasonal packaging options, or promotio
 
 **Please note that this configuration is applicable only for the "Multiselect Checkbox" Input Type**
 
-[![Multiselect Checkbox](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773291476775.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773291476775.webp)
+[![Multiselect Checkbox](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773291476775.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773291476775.webp)
 
 This setting gives more control to sellers over how and until when their custom options should be visible to customers.
 

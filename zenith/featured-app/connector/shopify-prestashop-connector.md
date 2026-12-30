@@ -251,6 +251,45 @@ Sellers can directly download the PrestaShop Module from PrestaShop details sect
 
 [![Module](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopfive.webp)
 
+## How to replace your PrestaShop webservice key {#replace-prestashop-webservice-key}
+
+The marketplace uses your PrestaShop webservice key as the seller’s access token. Keep the current key enabled until you’ve tested the replacement.
+
+### Step 1. Find the current key
+
+In your PrestaShop back office, go to **Advanced Parameters → Webservice**. Identify the key used by the marketplace connector and note its description and resource permissions.
+
+[![Advanced Parameters and Webservice in the PrestaShop sidebar](/image/key-rotation/prestashop-menu.svg)](/image/key-rotation/prestashop-menu.svg)
+
+### Step 2. Generate a replacement key
+
+Select **Add new webservice key** at the top right of the Webservice page.
+
+[![Add new webservice key button on the Webservice page](/image/key-rotation/prestashop-add.svg)](/image/key-rotation/prestashop-add.svg)
+
+1. Select **Generate** to create a 32-character key.
+2. Enter a distinct **Key description**, such as `Marketplace connector – replacement`. Leave **Enable webservice key** set to **Yes**.
+3. Under **Permissions**, give the new key the same permissions as the old key. Open the old key in another tab and compare them one by one. You can also check the [permissions required by the connector](#permissions-required-in-prestashop-for-sellers).
+4. Copy the new key securely and select **Save**.
+
+[![Generate button, enabled webservice key and resource permissions on the new key form](/image/key-rotation/prestashop-generate.svg)](/image/key-rotation/prestashop-generate.svg)
+
+::: warning IMPORTANT
+The new webservice key must have **the same permissions as the old key**. A missing permission can stop product import, inventory or order sync.
+:::
+
+Ask your hosting provider to [whitelist the marketplace IP addresses](#allow-marketplace-ips) before you test the new key.
+
+### Step 3. Replace the access token in the seller panel
+
+Open **Configuration → PrestaShop Configuration** in the marketplace seller panel. Under **PrestaShop App Configuration**, replace the **Access Token** with the new key. Leave the store URL and other settings unchanged, then select **Save**.
+
+### Step 4. Test the connection and disable the old key
+
+1. Select **Import Product** and [import one product by ID](#seller-importing-products) that you want to add to the marketplace.
+2. Check that the product appears in **Product Listing**. If the import fails, keep the old key enabled and check the new token and resource permissions.
+3. Once the import succeeds, confirm that no other integration uses the old key. Return to **Advanced Parameters → Webservice** in PrestaShop and turn off **Enabled** for the old key only.
+
  PrestaShop Payment Details
 ----------------------------
 While configuring PrestaShop details on admin’s store, the seller needs to enter Payment Method Name and Payment Method Module.
@@ -293,7 +332,7 @@ Seller will map all the Product’s Tags of admin’s Shopify store with the tag
 
 Clicking on the Map Tags button, Seller will enter the product tag created by admin and the tags of his/her PrestaShop to map them with each other. This will be a One to Many Mapping.
 
-[![PrestaShop 44](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)
+[![PrestaShop 44](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)
 
 **\-Type Mapping**  
 Seller will map the product type of admin’s Shopify store with product type of his own PrestaShop store. This will be a One to One Mapping.
@@ -410,10 +449,9 @@ the option names can be then mapped with their desired Shopify option names.
 
 [![option-name-mapping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseventeen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseventeen.webp)
 
-**The Multi-vendor Marketplace app server IP-**
+## Allow the marketplace IP addresses {#allow-marketplace-ips}
 
-
-Please whitelist all the following IP addresses at your end:
+Ask your PrestaShop hosting provider to whitelist the marketplace IP addresses, so that requests coming from these IPs are allowed. Whitelist only the IPs given in our [Whitelisted IPs](../../whitelisted-IPs/whitelisted-IPs.md) guide, also listed below. If they are blocked, the connector cannot reach your store, even with a valid webservice key.
 
 ```text
 13.215.19.53

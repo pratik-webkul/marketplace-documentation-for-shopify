@@ -199,13 +199,26 @@ body {
 }
 .menu-filter.filtering ~ .menu { display: none; }
 .VPNavBar .VPNavBarSearch { padding-left: 12px; }
-.menu-filter.top + .VPNavBarSearch .DocSearch-Button .DocSearch-Button-Keys,
-.menu-filter.top + .VPNavBarSearch .DocSearch-Button .DocSearch-Button-Placeholder { display: none; }
-.menu-filter.top + .VPNavBarSearch .DocSearch-Button { padding: 10px; }
-.menu-filter.top + .VPNavBarSearch .DocSearch-Button .DocSearch-Search-Icon { margin: 0; }
+/* The homepage hero and keyboard shortcuts still use the VitePress search trigger. */
+@media (min-width: 768px) {
+  .menu-filter.top + .VPNavBarSearch .DocSearch-Button { display: none; }
+}
 .VPNavBar .content-body { gap: 2px; }
 .VPNavBar .menu { margin-left: auto; }
 .VPNavBar .VPNavBarMenuLink { padding-inline: 9px; }
+.VPNavBar .VPNavBarMenuLink[href="https://egsma.io/shopify-multivendor-marketplace/"] {
+  align-self: center;
+  line-height: 34px;
+  border-radius: 10px;
+  background: var(--brand-tint);
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px #5488fa42;
+  transition: box-shadow .2s;
+}
+.VPNavBar .VPNavBarMenuLink[href="https://egsma.io/shopify-multivendor-marketplace/"]:is(:hover, :focus-visible) {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
 #google_translate_element:empty { margin: 0; }
 #google_translate_element { overflow: hidden; }
 @media (max-width: 1199px) {

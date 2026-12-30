@@ -47,7 +47,7 @@ ADMIN END
 
 As soon as the admin enables this feature app, a new sub-menu gets added in the Configuration menu of the app i.e. Blue Dart Configuration. Now, the admin needs to have an account on **[Blue Dart](https://bluedart.com/)**.
 
-[![Blue Dart](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bluedartconfigdash.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bluedartconfigdash.webp)
+[![Blue Dart](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bluedartconfigdash.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bluedartconfigdash.webp)
 
 Visiting the BlueDart Configuration section, the admin needs to configure all the details and do the settings accordingly. These details include the Licence Key, Customer Code, Origin Area Code, and Login ID.
 
