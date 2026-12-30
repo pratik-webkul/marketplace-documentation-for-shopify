@@ -189,6 +189,39 @@ That is, whenever an order is created or product is created/updated/deleted at S
 
 Coming back to the Multivendor App again, Seller can now map admin's product Categories & Tags with his/her own WooCommerce categories & product tags.
 
+## How to replace your WooCommerce API key and secret {#replace-woocommerce-api-keys}
+
+If your WooCommerce store is already connected, keep the current key active until you verify the replacement. Note the old key’s description and the last few characters of its consumer key so you can identify it later.
+
+### Step 1. Generate a new key pair in WordPress
+
+1. Open **WooCommerce → Settings → Advanced → REST API** and select **Add key**.
+2. Enter a distinct description, such as `Marketplace connector – December 2026`. Select the WordPress user who manages the connection and set **Permissions** to **Read/Write**.
+3. Select **Generate API key**. Copy both the **Consumer key** and **Consumer secret** before leaving the page. WooCommerce only displays the secret once.
+
+[![Add key on the WooCommerce REST API settings page](https://woocommerce.com/wp-content/uploads/2014/02/Creating-a-REST-API-key-for-WooCommerce.png?w=980)](https://woocommerce.com/wp-content/uploads/2014/02/Creating-a-REST-API-key-for-WooCommerce.png?w=980)
+
+### Step 2. Update the keys in the marketplace seller panel
+
+Go to **Configuration → WooCommerce Configuration** and open **WooCommerce App Configuration**. Replace both values using the new pair.
+
+| WooCommerce credential | Seller panel field |
+| --- | --- |
+| Consumer key | API Key |
+| Consumer secret | Secret Key |
+
+Leave the store URL and other settings unchanged. Select **Save**.
+
+[![API Key and Secret Key fields in the seller panel’s WooCommerce configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)
+
+### Step 3. Verify the connection
+
+Select **Import Products** and [import one product by ID](#import-products-from-woocommerce-to-shopify) that you plan to add to the marketplace. Check that it appears in **Product Listing**. If the import fails, keep the old key active and check that both values came from the same key pair and the WordPress user has the required permissions.
+
+### Step 4. Revoke the old key in WooCommerce
+
+Once the import succeeds, confirm that no other integration still uses the old key. Return to **WooCommerce → Settings → Advanced → REST API**. Match the description and ending characters you noted earlier, open the old key’s details and select **Revoke key**.
+
  Category Mapping
 ----------------
 From this section, Seller will map admin’s pre-defined store collections with seller’s WooCommerce Collection.
