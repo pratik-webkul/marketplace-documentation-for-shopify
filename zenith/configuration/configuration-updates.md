@@ -679,7 +679,7 @@ So, as soon as you enable the “**Minimum Purchase Amount**” tab, the same wi
 
 That is, sellers can set a minimum amount required for the customers while purchasing products.
 
-[![MULTIVENDOR MARKETPLACE](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellermpa.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellermpa.webp)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellermpa.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellermpa.webp)
 
 Now, only when the cart amount reaches the “minimum purchase amount”, the customers can proceed for checkout.
 

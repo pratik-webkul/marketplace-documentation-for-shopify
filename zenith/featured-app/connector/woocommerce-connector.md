@@ -49,9 +49,20 @@ Eligibility for a product to be imported into the multivendor app as well as on 
 *   The number of **variants/variations cannot be more than 100** as Shopify allows only up to 100 variants.
 *   The product should not be "**downloadable"** or **"virtual**".
 *   The product should be "**purchasable**" (Product should have quantity OR price).
-*   The Multi-vendor Marketplace app **server IPs must be whitelisted** -
+*   The Multi-vendor Marketplace app **server IPs must be whitelisted**. See [Allow the marketplace IP addresses](#allow-marketplace-ips).
 
-Please whitelist all the following IP addresses at your end:
+**Important Note:-** Please make sure that the Woocommerce Store URL of Your seller is accessible from the code end i.e.
+
+Store URL must return with "200 or 201 OK" status for successful integration with the app.
+
+**Please ask Your Sellers to contact their Store manager to make the store URL accessible from the code end.** 
+
+Also **NOTE**:-  
+No of Woocommerce Product's attributes will be equal to its Variant's attributes count. Otherwise, Products will not be synced properly & products will not get published to your store.
+
+## Allow the marketplace IP addresses {#allow-marketplace-ips}
+
+Ask your WordPress hosting provider to whitelist the marketplace IP addresses, so that requests coming from these IPs are allowed. Whitelist only the IPs given in our [Whitelisted IPs](../../whitelisted-IPs/whitelisted-IPs.md) guide, also listed below. If they are blocked, the connector cannot reach your store, even with valid API keys.
 
 ```text
 13.215.19.53
@@ -68,15 +79,6 @@ Please whitelist all the following IP addresses at your end:
 13.250.79.108
 3.1.34.177
 ```
-
-**Important Note:-** Please make sure that the Woocommerce Store URL of Your seller is accessible from the code end i.e.
-
-Store URL must return with "200 or 201 OK" status for successful integration with the app.
-
-**Please ask Your Sellers to contact their Store manager to make the store URL accessible from the code end.** 
-
-Also **NOTE**:-  
-No of Woocommerce Product's attributes will be equal to its Variant's attributes count. Otherwise, Products will not be synced properly & products will not get published to your store.
 
  How to activate
 -----------------
@@ -188,6 +190,41 @@ Now, the seller will enter these URLs while setting Webhook & get all the data t
 That is, whenever an order is created or product is created/updated/deleted at Seller’s WooCommerce Store, the same will be updated in the Multivendor app.
 
 Coming back to the Multivendor App again, Seller can now map admin's product Categories & Tags with his/her own WooCommerce categories & product tags.
+
+## How to replace your WooCommerce API key and secret {#replace-woocommerce-api-keys}
+
+If your WooCommerce store is already connected, keep the current key active until you verify the replacement. Note the old key’s description and the last few characters of its consumer key so you can identify it later.
+
+### Step 1. Generate a new key pair in WordPress
+
+1. Open **WooCommerce → Settings → Advanced → REST API** and select **Add key**.
+2. Enter a distinct description, such as `Marketplace connector – December 2026`. Select the WordPress user who manages the connection and set **Permissions** to the same level as the old key. The connector needs **Read/Write**.
+3. Select **Generate API key**. Copy both the **Consumer key** and **Consumer secret** before leaving the page. WooCommerce only displays the secret once.
+
+[![Add key on the WooCommerce REST API settings page](https://woocommerce.com/wp-content/uploads/2014/02/Creating-a-REST-API-key-for-WooCommerce.png?w=980)](https://woocommerce.com/wp-content/uploads/2014/02/Creating-a-REST-API-key-for-WooCommerce.png?w=980)
+
+Ask your hosting provider to [whitelist the marketplace IP addresses](#allow-marketplace-ips) before you test the new keys.
+
+### Step 2. Update the keys in the marketplace seller panel
+
+Go to **Configuration → WooCommerce Configuration** and open **WooCommerce App Configuration**. Replace both values using the new pair.
+
+| WooCommerce credential | Seller panel field |
+| --- | --- |
+| Consumer key | API Key |
+| Consumer secret | Secret Key |
+
+Leave the store URL and other settings unchanged. Select **Save**.
+
+[![API Key and Secret Key fields in the seller panel’s WooCommerce configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)
+
+### Step 3. Verify the connection
+
+Select **Import Products** and [import one product by ID](#import-products-from-woocommerce-to-shopify) that you plan to add to the marketplace. Check that it appears in **Product Listing**. If the import fails, keep the old key active and check that both values came from the same key pair and the WordPress user has the required permissions.
+
+### Step 4. Revoke the old key in WooCommerce
+
+Once the import succeeds, confirm that no other integration still uses the old key. Return to **WooCommerce → Settings → Advanced → REST API**. Match the description and ending characters you noted earlier, open the old key’s details and select **Revoke key**.
 
  Category Mapping
 ----------------

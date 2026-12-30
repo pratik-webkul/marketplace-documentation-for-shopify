@@ -284,32 +284,6 @@ If the product IDs don't match, the existing products will not be updated and ne
 
 [![image-168](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/82addproductcsv.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/82addproductcsv.webp)
 
-
-
-
-
-Haan, images ke liye descriptive alt text add kar diya hai. Main sirf image references ko update kar raha hoon:
-
-**Refer:** [![Restriction Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/restrictionconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/restrictionconfig.webp)
-
-**Refer:** [![Assign Product Types to Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/assigntype.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/assigntype.webp)
-
-**Refer:** [![Product Type Selection for Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/editproductseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/editproductseller.webp)
-
-**Refer:** [![Product Type Restriction for Existing Seller Product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/noactionallowedseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/noactionallowedseller.webp)
-
-**Refer:** [![Assign Product Types to Staff](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/assigntypetostaff.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/assigntypetostaff.webp)
-
-**Refer:** [![Product Type Selection for Staff](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/editproductstaff.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/editproductstaff.webp)
-
-**Refer:** [![Product Type Restriction for Existing Staff Product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/noactionstaff.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/noactionstaff.webp)
-Agar aap chaho to main poore Markdown content mein ye alt texts directly replace karke complete final version bhi de sakta hoon.
-
-
-ek sath kro poore doc m 
-
-Bilkul — poore document ko ek saath, main headings ko hi index-worthy rakhte hue aur sabhi images ke descriptive alt text ke saath:
-
 # Product Type-Based Access Restriction
 
 The **Product Type-Based Access Restriction** feature allows the admin to restrict which product types sellers can use while creating or managing products. Sellers can also apply similar restrictions to their staff members.
@@ -648,6 +622,16 @@ Admins can easily manage inventory by filtering the product variant inventory li
 Seller Panel:
 
 [![Variant Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervar-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervar-scaled.webp)
+
+## Export variant inventory details
+
+Marketplace admins and sellers can export variant inventory details from their respective panels.
+
+1. Go to **Products > Variant Inventory**.
+2. On the **All Sold Variants Products** page, select **Export Details** in the upper-right corner.
+3. Open the exported file to review the inventory details for your variants.
+
+[![Export Details button above the variant inventory list](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportvariantproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportvariantproduct.webp)
 
  Manage products as Draft Product
 ----------------------------------

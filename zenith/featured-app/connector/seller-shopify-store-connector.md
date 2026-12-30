@@ -197,6 +197,54 @@ Once you complete this step, the system redirects you to your Shopify store. Cli
 
 [![install ](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)
 
+
+ How to Whitelist IP Addresses in Shopify Custom App
+-----------------------
+
+Follow the steps below to whitelist IP addresses in your Shopify Custom App.
+
+### Step 1: Open Shopify Developer Dashboard
+
+First, visit the [Shopify Developer Dashboard](https://dev.shopify.com/).
+
+Select the custom app for which you want to whitelist IP addresses.
+
+![Select Custom App](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/devdashipallow.webp)
+
+### Step 2: Open IP Allowlist
+
+After selecting your custom app, locate the **IP Allowlist** option and click on it.
+
+Next, click on **Create Policy** to configure a new IP allowlist policy.
+
+![Create IP Allowlist Policy](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/createrule.webp)
+
+### Step 3: Add IP Addresses
+
+Navigate to the **Rules** section and click on **Add Rule**.
+
+Enter all the IP addresses you want to whitelist and create the rule to save your configuration.
+
+Once the rule is created successfully, the added IP addresses will be whitelisted for your custom app.
+
+### Step 4: Verify Whitelisted IP Addresses
+
+After creating the rule, you can view the added IP addresses in the IP Allowlist section.
+
+![Added IP Addresses](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/ipsadded.webp)
+
+You can also verify the configured IP addresses in the rules section.
+
+![Verify IP Addresses](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/checkaddedips.webp)
+
+**Your IP addresses are now successfully whitelisted in the Shopify Custom App.**
+
+### Step 5: View and Copy Whitelisted IP Addresses
+
+You can view the complete list of whitelisted IP addresses and copy them from the following section:
+
+[View Whitelisted IP Addresses](/zenith/whitelisted-IPs/whitelisted-IPs)
+
  LEGACY WORKFLOW (Old)
 ------------------
 To make the product sync features work, the seller first needs to create a custom app on their Shopify store.

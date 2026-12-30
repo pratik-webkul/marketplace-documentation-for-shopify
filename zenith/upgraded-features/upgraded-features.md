@@ -884,7 +884,7 @@ Firstly, you need to **provide the required permissions** in the Shopify private
 2.  For **INVENTORY**:- View or manage inventory across multiple locations  
     Access scopes: read\_inventory, write\_inventory
 
-Version Supported:- The webhook API version should be **2020-01**
+Version Supported:- The webhook API version should be **2026-04**
 
 **MARK:- Be very specific about the permissions. If it is wrong, no data will be updated as no API gets hit.**
 

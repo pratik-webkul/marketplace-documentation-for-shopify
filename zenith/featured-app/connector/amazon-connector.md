@@ -109,8 +109,40 @@ The other details that need to be configured here are -
 
 **Currency:** The currency used in the seller's Amazon store.
 
- Amazon Reports
--------------------------
+## How to rotate your Amazon client secret {#rotate-amazon-client-secret}
+
+Amazon requires you to rotate the Login with Amazon (LWA) client secret of your app every 180 days. If you miss the deadline, the connector can no longer call Amazon. Only the primary account user can rotate the secret.
+
+::: warning IMPORTANT
+Have the seller panel open before you start, and save the new secret there right away. The old secret stops working within seven days, and in some cases immediately.
+:::
+
+### Step 1. Open your LWA credentials
+
+Sign in to the [Amazon Solution Provider Portal](https://solutionproviderportal.amazon.com/). In **Developer Central**, find your connector app. In the **LWA credentials** column, select the view link. For a sandbox app it reads **View sandbox credentials**.
+
+[![View sandbox credentials link in the LWA credentials column](/image/key-rotation/amazon-lwa-view.webp)](/image/key-rotation/amazon-lwa-view.webp)
+
+### Step 2. Rotate the secret
+
+1. Select **Rotate secret**, read the warning and confirm.
+2. Expand **Client secret** and copy the new secret.
+3. Note the new **Rotation Deadline** and set a reminder before that date.
+
+[![Client secret and Rotate secret controls in the LWA credentials window](/image/key-rotation/amazon-lwa-rotate.webp)](/image/key-rotation/amazon-lwa-rotate.webp)
+
+### Step 3. Update the seller panel
+
+Open **Configuration → Amazon Configuration** in the marketplace seller panel. Replace **App Client Secret Key** with the new secret and save. Your client identifier (**App Client Id**) stays the same, and you do not need to authorize the app again.
+
+[![App Client Id and App Client Secret Key fields in the Amazon Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ac9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ac9.webp)
+
+### Step 4. Test the connection
+
+[Import a report](#amazon-reports) from Amazon and check that it completes. Amazon can return a 403 error for up to five minutes after rotation, so wait and retry. If it still fails, copy the new secret into the seller panel again.
+
+## Amazon Reports {#amazon-reports}
+
 Once the seller has configured the Amazon details, they will have the option to view and import reports from Amazon.
 
 Amazon provides reports and on the basis of their reports we can import the products from Amazon

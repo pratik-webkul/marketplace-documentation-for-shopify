@@ -14,6 +14,7 @@ const details = {
   'Featured app': ['apps', 'Connect services and explore marketplace add-ons.'],
   'Marketplace shipping': ['truck', 'Set shipping methods and delivery rates.'],
   'Whitelisted IPs': ['shield', 'Find IP addresses for access rules.'],
+  'Key rotation': ['key', 'Update credentials for Shopify, PayPal Payout, Stripe and SMTP.'],
   'Distributed Marketplace': ['globe', 'Connect stores in a distributed network.'],
   'Hyperlocal Marketplace': ['pin', 'Show nearby sellers and local products.'],
   'Digital Marketplace': ['book', 'Sell music and e-books online.'],
