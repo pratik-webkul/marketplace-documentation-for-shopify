@@ -77,6 +77,16 @@ The admin can use the "filter by" option in the product listing to search the pr
 
 [![Screenshot10](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/addproductfilter.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/addproductfilter.webp)
 
+## Upload product photos and videos with a mobile camera
+
+Marketplace admins and sellers can capture photos and videos directly from the product form on a mobile device.
+
+1. Open the product form in the admin or seller panel.
+2. For a photo, tap **Take Photo** under **Product Image** and take the picture. For a video, use the camera option in the video upload field to record a clip.
+3. Confirm the upload and save the product. Reopen the listing to check that the photo or video appears.
+
+[![Take Photo button beside Upload Image in the mobile product form](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addpicfrommobile.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addpicfrommobile.webp)
+
  How to Add Variants?
 -----------------------
 > Represent one version of your product with multiple options.

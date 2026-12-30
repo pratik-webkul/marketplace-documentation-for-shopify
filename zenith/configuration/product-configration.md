@@ -649,6 +649,16 @@ Seller Panel:
 
 [![Variant Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervar-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervar-scaled.webp)
 
+## Export variant inventory details
+
+Marketplace admins and sellers can export variant inventory details from their respective panels.
+
+1. Go to **Products > Variant Inventory**.
+2. On the **All Sold Variants Products** page, select **Export Details** in the upper-right corner.
+3. Open the exported file to review the inventory details for your variants.
+
+[![Export Details button above the variant inventory list](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportvariantproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportvariantproduct.webp)
+
  Manage products as Draft Product
 ----------------------------------
 **Introducing the Draft Feature for Sellers!**  

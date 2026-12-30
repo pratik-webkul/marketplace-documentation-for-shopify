@@ -41,7 +41,7 @@
 .group:has(a[href*="/zenith/featured-app/"]) { --section-icon: var(--icon-apps); }
 .group:has(a[href*="/zenith/marketplace-shipping/"]) { --section-icon: var(--icon-truck); }
 .group:has(a[href*="/zenith/whitelisted-IPs/"]) { --section-icon: var(--icon-shield); }
-.group:has(a[href*="/zenith/configuration/shopify-app-credentials"]) { --section-icon: var(--icon-key); }
+.group:has(a[href*="/zenith/shopify-app-credentials-rotation/"]) { --section-icon: var(--icon-key); }
 .group:has(a[href*="/zenith/distributed-marketplace/"]) { --section-icon: var(--icon-globe); }
 .group:has(a[href*="/zenith/hyperlocal-marketplace/"]) { --section-icon: var(--icon-pin); }
 .group:has(a[href*="/zenith/digital-marketplace/"]) { --section-icon: var(--icon-book); }
@@ -105,4 +105,4 @@
 .link[href*="/zenith/introduction/recaptcha"] { --topic-icon: var(--icon-shield); }
 .link[href*="/zenith/introduction/pause-plan"] { --topic-icon: var(--icon-pause); }
 
-.link[href*="/zenith/configuration/shopify-app-credentials"] { --topic-icon: var(--icon-key); }
+.link[href*="/zenith/shopify-app-credentials-rotation/"] { --topic-icon: var(--icon-key); }

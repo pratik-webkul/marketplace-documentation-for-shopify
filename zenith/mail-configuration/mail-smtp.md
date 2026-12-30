@@ -95,7 +95,7 @@ SMTP host: smtp.gmail.com
 SMTP username: Your Gmail Address
 
   
-and, SMTP password: Your Gmail Password  
+SMTP password: Use a [Gmail app password](../key-rotation/smtp) if your account supports it.
 SMTP port number: SSL (465)
 
 (TLS): 587
