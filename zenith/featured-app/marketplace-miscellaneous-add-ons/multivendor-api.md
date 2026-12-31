@@ -1,6 +1,6 @@
 ---
 title: Multivendor API
-description: Multivendor API
+description: Set up Multivendor API access, assign permissions, restrict API users by IP address and give sellers access to their data.
 date: 2025-07-25
 author: Chirag Tyagi
 ---
@@ -100,7 +100,27 @@ This way, you can add user & assign certain permissions to let him/her access th
 
 ![apiv3 img5](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/mvmapifive-1200x606.webp)
 
-Now, let's see how the marketplace sellers will get access to multi-vendor APIs.
+## Restrict API access by IP address for a user {#restrict-api-access-by-ip}
+
+You can limit an existing API user's credentials to requests from specific IP addresses or network ranges. If **Enforce IP Restriction** is off, the store-level setting applies.
+
+1. In the Multivendor Marketplace (MVM) admin panel, open **Multivendor API**. On the **API Credentials** page, find the user and click the three dots in the **Action** column.
+
+   ![Three-dot menu for the selected API user](/image/multivendor-api/user-actions.webp)
+
+2. Select **IP Restriction**.
+
+   ![IP Restriction in the user's Action menu](/image/multivendor-api/ip-menu.webp)
+
+3. Turn on **Enforce IP Restriction**.
+4. Under **Allowed IPs**, enter the public IP address or CIDR range of the server that calls the MVM API. Press **Enter** after each entry.
+5. Click **Save**.
+
+   ![Enforce IP Restriction turned on, with Allowed IPs and Save highlighted](/image/multivendor-api/allowed-ips.webp)
+
+To verify the restriction, make a permitted API request from an allowed server using this user's credentials. The same request from an unlisted address should be blocked.
+
+If your firewall also needs to accept requests **from MVM** to your server, see [Whitelisted IPs](../../whitelisted-IPs/whitelisted-IPs.md#ip-addresses-to-whitelist). That list covers traffic in the opposite direction.
 
  How to Allow Sellers to Get Access to APIs?
 -------------------------
