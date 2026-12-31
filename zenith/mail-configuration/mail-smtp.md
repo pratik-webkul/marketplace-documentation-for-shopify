@@ -107,33 +107,7 @@ Learn More:- [https://support.google.com/mail/?p=BadCredentials](https://support
 In case you are using Sendgrid SMTP:
 ------------------------------------
 
-If you have enabled "IP access management" On your Sendgrid account, please make sure to whitelist these IPs:
-
-**54.255.33.47**
-
-**18.138.8.137**
-
-**47.129.250.24**
-
-**54.179.1.53**
-
-**18.136.7.41**
-
-**13.229.6.57**
-
-**18.138.9.81**
-
-**52.74.127.6**
-
-**13.228.91.147**
-
-**13.250.79.108**
-
-**13.229.100.249**
-
-**52.220.12.7**
-
-**3.1.34.177**
+If you use **IP Access Management** in SendGrid, allow every address listed in the [Whitelisted IPs guide](../whitelisted-IPs/whitelisted-IPs.md#ip-addresses-to-whitelist).
 
 **Difference between TLS & SSL?**
 ---------------------------------

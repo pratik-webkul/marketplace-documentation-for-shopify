@@ -451,23 +451,7 @@ the option names can be then mapped with their desired Shopify option names.
 
 ## Allow the marketplace IP addresses {#allow-marketplace-ips}
 
-Ask your PrestaShop hosting provider to whitelist the marketplace IP addresses, so that requests coming from these IPs are allowed. Whitelist only the IPs given in our [Whitelisted IPs](../../whitelisted-IPs/whitelisted-IPs.md) guide, also listed below. If they are blocked, the connector cannot reach your store, even with a valid webservice key.
-
-```text
-13.215.19.53
-52.77.24.38
-47.130.200.126
-54.179.198.108
-18.138.9.81
-13.229.6.57
-52.74.127.6
-18.136.7.41
-13.228.91.147
-52.220.12.7
-13.229.100.249
-13.250.79.108
-3.1.34.177
-```
+Ask your PrestaShop hosting provider to whitelist every address in the [Whitelisted IPs guide](../../whitelisted-IPs/whitelisted-IPs.md#ip-addresses-to-whitelist).
 
 
 ### SCHEDULE DEMO

@@ -73,28 +73,7 @@ So in case you want to perform some tests first then please add the Test Mode Ke
 
 On you click on the Generate key you will get the Secret key and Key ID.
 
-Note: If the Admin is using the live key, then he/she will need to add their public IPs.  
-
-Please whitelist all the following IP addresses at your end:
-
-```text
-13.215.19.53
-52.77.24.38
-47.130.200.126
-54.179.198.108
-18.138.9.81
-13.229.6.57
-52.74.127.6
-18.136.7.41
-13.228.91.147
-52.220.12.7
-13.229.100.249
-13.250.79.108
-3.1.34.177
-```
-
-To Add the IPs kindly refer to the link below:  
-[https://razorpay.com/docs/x/dashboard/allowlist-ip](https://razorpay.com/docs/x/dashboard/allowlist-ip)
+If you use a live key, add every address from the [Whitelisted IPs guide](../whitelisted-IPs/whitelisted-IPs.md#ip-addresses-to-whitelist) to your RazorpayX allowlist. Follow [Razorpay’s instructions for adding IP addresses](https://razorpay.com/docs/x/dashboard/allowlist-ip).
 
 ### Account Number
 
