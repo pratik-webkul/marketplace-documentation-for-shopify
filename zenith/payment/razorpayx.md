@@ -1,6 +1,6 @@
 ---
 title: RazorPayX
-description: RazorPayX Configuration
+description: Configure RazorpayX seller payouts, rotate API keys and replace the credentials in Multivendor Marketplace.
 date: 2025-06-27
 author: Chirag Tyagi
 ---
@@ -54,6 +54,8 @@ In case you have enabled the [**Cashable amount**](/zenith/payment/paypal.html#p
 
 ### Key ID and Secret Key
 
+Already have a key? [Rotate your RazorpayX API keys](#rotate-razorpayx-api-keys) to replace it.
+
 
 To get your Razor PayX Key ID & Secret Key, you need to login to your Razor PayX account by visiting the following link: [https://x.razorpay.com/auth](https://x.razorpay.com/auth)
 
@@ -97,7 +99,11 @@ Add "payout.processed" and "payout.reversed" as active events.
 
 Save
 
-That is not for the admin Side now Seller needs to configure the Razor PayX at their Seller panel side.
+For first-time setup, continue to [seller configuration](#configuration-for-seller-s-panel).
+
+## Rotate RazorpayX API keys {#rotate-razorpayx-api-keys}
+
+<!--@include: ../key-rotation/razorpayx.md#rotation-->
 
  Configuration for Seller’s Panel
 ------------------
