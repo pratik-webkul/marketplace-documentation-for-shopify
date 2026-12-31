@@ -405,6 +405,7 @@ markdown: {
           items: [
             { text: 'Rotate the Seller Shopify Store Connector secret', link: '/zenith/shopify-app-credentials-rotation/add-shopify-app-credentials-rotation' },
             { text: 'Rotate the PayPal Payout secret', link: '/zenith/key-rotation/paypal-payout' },
+            { text: 'Rotate RazorpayX API keys', link: '/zenith/key-rotation/razorpayx' },
             { text: 'Rotate the Stripe secret key', link: '/zenith/key-rotation/stripe' },
             { text: 'Rotate the SMTP password', link: '/zenith/key-rotation/smtp' }
           ]

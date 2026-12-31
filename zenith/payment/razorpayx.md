@@ -1,6 +1,6 @@
 ---
 title: RazorPayX
-description: RazorPayX Configuration
+description: Configure RazorpayX seller payouts, rotate API keys and replace the credentials in Multivendor Marketplace.
 date: 2025-06-27
 author: Chirag Tyagi
 ---
@@ -54,6 +54,8 @@ In case you have enabled the [**Cashable amount**](/zenith/payment/paypal.html#p
 
 ### Key ID and Secret Key
 
+Already have a key? [Rotate your RazorpayX API keys](#rotate-razorpayx-api-keys) to replace it.
+
 
 To get your Razor PayX Key ID & Secret Key, you need to login to your Razor PayX account by visiting the following link: [https://x.razorpay.com/auth](https://x.razorpay.com/auth)
 
@@ -73,28 +75,7 @@ So in case you want to perform some tests first then please add the Test Mode Ke
 
 On you click on the Generate key you will get the Secret key and Key ID.
 
-Note: If the Admin is using the live key, then he/she will need to add their public IPs.  
-
-Please whitelist all the following IP addresses at your end:
-
-```text
-13.215.19.53
-52.77.24.38
-47.130.200.126
-54.179.198.108
-18.138.9.81
-13.229.6.57
-52.74.127.6
-18.136.7.41
-13.228.91.147
-52.220.12.7
-13.229.100.249
-13.250.79.108
-3.1.34.177
-```
-
-To Add the IPs kindly refer to the link below:  
-[https://razorpay.com/docs/x/dashboard/allowlist-ip](https://razorpay.com/docs/x/dashboard/allowlist-ip)
+If you use a live key, add every address from the [Whitelisted IPs guide](../whitelisted-IPs/whitelisted-IPs.md#ip-addresses-to-whitelist) to your RazorpayX allowlist. Follow [Razorpay’s instructions for adding IP addresses](https://razorpay.com/docs/x/dashboard/allowlist-ip).
 
 ### Account Number
 
@@ -118,7 +99,11 @@ Add "payout.processed" and "payout.reversed" as active events.
 
 Save
 
-That is not for the admin Side now Seller needs to configure the Razor PayX at their Seller panel side.
+For first-time setup, continue to [seller configuration](#configuration-for-seller-s-panel).
+
+## Rotate RazorpayX API keys {#rotate-razorpayx-api-keys}
+
+<!--@include: ../key-rotation/razorpayx.md#rotation-->
 
  Configuration for Seller’s Panel
 ------------------
